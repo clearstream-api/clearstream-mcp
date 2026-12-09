@@ -1,7 +1,7 @@
 {
   "name": "clearstream-mcp",
   "mcpName": "io.github.badisimo99/clearstream-mcp",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Official Model Context Protocol (MCP) server exposing all 20 Clearstream pure-HTTP (256 MB, zero-login, Standby-ready) Apify Data APIs to Claude Desktop, Cursor, Windsurf, Cline, and AI agents.",
   "type": "module",
   "bin": {

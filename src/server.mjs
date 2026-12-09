@@ -2,8 +2,10 @@ import { CLEARSTREAM_TOOLS } from './catalog.mjs';
 
 export const SERVER_INFO = {
   name: 'clearstream-mcp',
-  version: '1.0.0',
+  version: '1.0.2',
 };
+
+export const MAX_DUPLICATED_STRUCTURED_BYTES = 256 * 1024; // Avoid 3x RAM duplication on large MCP responses
 
 export function getActiveTools(filterCsv = process.env.CLEARSTREAM_ACTORS) {
   if (!filterCsv || !filterCsv.trim()) return CLEARSTREAM_TOOLS;
@@ -79,7 +81,7 @@ export async function handleMcpMessage(msg, options = {}) {
           capabilities: { tools: { listChanged: false } },
           serverInfo: SERVER_INFO,
           instructions:
-            'Clearstream MCP Server provides 20 fast, pure-HTTP Apify data extraction APIs. Call any tool with structured arguments; failed/empty items are never billed.',
+            'Clearstream MCP Server provides 20 fast, pure-HTTP Apify data extraction APIs ($0.09–$4.90/1k). Call any tool with structured arguments; failed/empty items are never billed.',
         },
       };
 
@@ -94,7 +96,7 @@ export async function handleMcpMessage(msg, options = {}) {
           tools: tools.map((t) => ({
             name: t.toolName,
             title: `${t.title} (${t.priceLabel})`,
-            description: `${t.description} [Apify Actor: ${t.actorSlug}, ${t.priceLabel}]`,
+            description: `${t.description} [Apify Actor: ${t.actorSlug}, ${t.priceLabel}, ${t.availability}]`,
             inputSchema: t.inputSchema,
             annotations: {
               readOnlyHint: true,
@@ -124,12 +126,14 @@ export async function handleMcpMessage(msg, options = {}) {
           itemCount: Array.isArray(items) ? items.length : 1,
           items: Array.isArray(items) ? items : [items],
         };
+        const serializedText = JSON.stringify(payload);
+        const includeStructured = Buffer.byteLength(serializedText, 'utf8') <= MAX_DUPLICATED_STRUCTURED_BYTES;
         return {
           jsonrpc: '2.0',
           id: msg.id,
           result: {
-            content: [{ type: 'text', text: JSON.stringify(payload) }],
-            structuredContent: payload,
+            content: [{ type: 'text', text: serializedText }],
+            ...(includeStructured ? { structuredContent: payload } : {}),
             isError: false,
           },
         };
