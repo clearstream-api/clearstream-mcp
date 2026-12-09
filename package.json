@@ -1,0 +1,48 @@
+{
+  "name": "clearstream-mcp",
+  "mcpName": "io.github.badisimo99/clearstream-mcp",
+  "version": "1.0.0",
+  "description": "Official Model Context Protocol (MCP) server exposing all 20 Clearstream pure-HTTP (256 MB, zero-login, Standby-ready) Apify Data APIs to Claude Desktop, Cursor, Windsurf, Cline, and AI agents.",
+  "type": "module",
+  "bin": {
+    "clearstream-mcp": "./bin/clearstream-mcp.mjs"
+  },
+  "main": "./src/server.mjs",
+  "files": [
+    "bin/",
+    "src/",
+    "server.json",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node ./bin/clearstream-mcp.mjs",
+    "test": "node --test ./test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "apify",
+    "clearstream",
+    "claude",
+    "cursor",
+    "ai-agents",
+    "web-scraping",
+    "youtube-transcript",
+    "linkedin-jobs",
+    "reddit-api",
+    "email-verifier",
+    "sec-edgar",
+    "seo-audit",
+    "rag"
+  ],
+  "author": "Clearstream (@clearstream)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/badisimo99/clearstream-mcp.git"
+  },
+  "homepage": "https://apify.com/clearstream"
+}
