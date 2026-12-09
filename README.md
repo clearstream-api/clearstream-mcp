@@ -2,8 +2,20 @@
 
 Zero-dependency Node.js **Model Context Protocol (MCP)** server (`stdio` JSON-RPC 2.0, `2025-03-26` / `2024-11-05`) exposing **20 real-time web extraction, research, and verification tools** backed by the Apify REST API.
 
+[![Glama MCP Server Score](https://glama.ai/mcp/servers/badisimo99/clearstream-mcp/badges/score.svg)](https://glama.ai/mcp/servers/badisimo99/clearstream-mcp)
 [![Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.badisimo99/clearstream-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.badisimo99/clearstream-mcp)
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.badisimo99%2Fclearstream--mcp-111827)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.badisimo99/clearstream-mcp)
+
+<a href="https://glama.ai/mcp/servers/badisimo99/clearstream-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/badisimo99/clearstream-mcp/badges/card.svg" alt="clearstream-mcp MCP server" />
+</a>
+
+## Try Online on Glama
+
+Visit the [clearstream-mcp Glama MCP server listing](https://glama.ai/mcp/servers/badisimo99/clearstream-mcp) before installing to:
+
+- browse all 20 server tools and check its live quality score
+- test the server online directly in your browser using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ## Architecture & Source Implementation
 
