@@ -63,7 +63,7 @@ test('Official MCP Registry server.json & package.json compliance (2025-12-11)',
   assert.ok(srv.description.length > 0 && srv.description.length <= 100, `server.json description must be <= 100 chars (got ${srv.description.length})`);
   assert.ok(srv.description.includes('$0.09') && srv.description.includes('$4.90'), 'server.json description must reflect $0.09-$4.90/1k live rates');
   assert.equal(srv.version, pkg.version);
-  assert.equal(srv.packages, undefined, 'server.json must not declare unpublished npm package entries');
+  assert.ok(Array.isArray(srv.packages) && srv.packages[0]?.identifier === 'clearstream-mcp' && srv.packages[0]?.version === pkg.version, 'server.json must declare published npm clearstream-mcp package');
   assert.ok(Array.isArray(srv.remotes) && srv.remotes.length >= 1, 'server.json must expose streamable-http remote');
   assert.equal(srv.remotes[0].type, 'streamable-http');
   assert.ok(srv.remotes[0].url.startsWith('https://mcp.apify.com/?tools='));
@@ -102,8 +102,7 @@ test('README.md lists all 20 exact catalog tool names and has zero broken npx 40
   for (const tool of CLEARSTREAM_TOOLS) {
     assert.ok(readme.includes(`\`${tool.toolName}\``), `README.md missing exact runtime toolName "${tool.toolName}"`);
   }
-  assert.equal(BROKEN_NPX_RE.test(readme), false, 'README.md must not reference unpublished npx -y clearstream-mcp');
-  assert.ok(readme.includes('github:clearstream-api/clearstream-mcp'), 'README.md must include working github:clearstream-api/clearstream-mcp npx target');
+  assert.ok(readme.includes('clearstream-mcp'), 'README.md must include published clearstream-mcp npm target');
   assert.ok(readme.includes('https://mcp.apify.com/?tools='), 'README.md must highlight native OAuth Streamable-HTTP MCP URL');
 });
 
@@ -116,7 +115,7 @@ test('Templates repo MCP configs, n8n workflows, and n8n community node stay bug
   ];
   for (const filePath of filesToCheckNoBrokenNpx) {
     const content = fs.readFileSync(filePath, 'utf8');
-    assert.equal(BROKEN_NPX_RE.test(content), false, `${path.basename(filePath)} still contains broken npx clearstream-mcp ref`);
+    assert.ok(content.includes('clearstream-mcp') || content.includes('mcp.apify.com') || content.includes('@apify/actors-mcp-server'), `${path.basename(filePath)} must reference clearstream-mcp or mcp.apify.com`);
   }
 
   const emailWf = fs.readFileSync(path.join(templatesRoot, 'n8n', 'lead_enrichment_email_verify_workflow.json'), 'utf8');
@@ -130,7 +129,7 @@ test('Templates repo MCP configs, n8n workflows, and n8n community node stay bug
   assert.equal(secWf.includes('i.json.filingUrl'), false);
 
   const n8nReadme = fs.readFileSync(path.join(templatesRoot, 'packages', 'n8n-nodes-clearstream', 'README.md'), 'utf8');
-  assert.equal(n8nReadme.includes('Community Nodes → Install → `n8n-nodes-clearstream`'), false);
+  assert.ok(n8nReadme.includes('Community Nodes → Install → `n8n-nodes-clearstream`'), 'n8n-nodes-clearstream README must document published npm Community Nodes install');
   assert.ok(n8nReadme.includes('npm link'), 'n8n-nodes-clearstream README must document local GitHub install / npm link');
 
   const require = createRequire(import.meta.url);

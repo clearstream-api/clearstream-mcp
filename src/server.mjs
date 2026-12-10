@@ -2,7 +2,7 @@ import { CLEARSTREAM_TOOLS } from './catalog.mjs';
 
 export const SERVER_INFO = {
   name: 'clearstream-mcp',
-  version: '1.0.2',
+  version: '1.1.1',
 };
 
 export const MAX_DUPLICATED_STRUCTURED_BYTES = 256 * 1024; // Avoid 3x RAM duplication on large MCP responses

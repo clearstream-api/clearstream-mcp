@@ -37,7 +37,7 @@ Requires Node.js `>= 20` and a free Apify API token (`$5/mo` free usage at [cons
   "mcpServers": {
     "clearstream": {
       "command": "npx",
-      "args": ["-y", "github:clearstream-api/clearstream-mcp"],
+      "args": ["-y", "clearstream-mcp"],
       "env": {
         "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
       }
