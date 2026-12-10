@@ -5,7 +5,7 @@ Zero-dependency Node.js **Model Context Protocol (MCP)** server (`stdio` JSON-RP
 [![Glama MCP Server Score](https://glama.ai/mcp/servers/badisimo99/clearstream-mcp/badges/score.svg)](https://glama.ai/mcp/servers/badisimo99/clearstream-mcp)
 [![Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.badisimo99/clearstream-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.badisimo99/clearstream-mcp)
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/badisimo99/clearstream-apify-mcp-templates)
-[![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.badisimo99%2Fclearstream--mcp-111827)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.badisimo99/clearstream-mcp)
+[![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.clearstream-api%2Fclearstream--mcp-111827)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.clearstream-api/clearstream-mcp)
 
 <a href="https://glama.ai/mcp/servers/badisimo99/clearstream-mcp">
   <img width="380" height="200" src="https://glama.ai/mcp/servers/badisimo99/clearstream-mcp/badges/card.svg" alt="clearstream-mcp MCP server" />
@@ -37,7 +37,7 @@ Requires Node.js `>= 20` and a free Apify API token (`$5/mo` free usage at [cons
   "mcpServers": {
     "clearstream": {
       "command": "npx",
-      "args": ["-y", "github:badisimo99/clearstream-mcp"],
+      "args": ["-y", "github:clearstream-api/clearstream-mcp"],
       "env": {
         "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
       }
@@ -90,7 +90,7 @@ This repository contains the complete standalone Node.js MCP server implementati
 Requires Node.js `>= 20` and an `APIFY_TOKEN` environment variable.
 
 ```bash
-git clone https://github.com/badisimo99/clearstream-mcp.git
+git clone https://github.com/clearstream-api/clearstream-mcp.git
 cd clearstream-mcp
 npm test
 APIFY_TOKEN="your_apify_token" node bin/clearstream-mcp.mjs

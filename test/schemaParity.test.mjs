@@ -103,7 +103,7 @@ test('README.md lists all 20 exact catalog tool names and has zero broken npx 40
     assert.ok(readme.includes(`\`${tool.toolName}\``), `README.md missing exact runtime toolName "${tool.toolName}"`);
   }
   assert.equal(BROKEN_NPX_RE.test(readme), false, 'README.md must not reference unpublished npx -y clearstream-mcp');
-  assert.ok(readme.includes('github:badisimo99/clearstream-mcp'), 'README.md must include working github:badisimo99/clearstream-mcp npx target');
+  assert.ok(readme.includes('github:clearstream-api/clearstream-mcp'), 'README.md must include working github:clearstream-api/clearstream-mcp npx target');
   assert.ok(readme.includes('https://mcp.apify.com/?tools='), 'README.md must highlight native OAuth Streamable-HTTP MCP URL');
 });
 
