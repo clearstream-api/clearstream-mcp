@@ -4,6 +4,7 @@ Zero-dependency Node.js **Model Context Protocol (MCP)** server (`stdio` JSON-RP
 
 [![Glama MCP Server Score](https://glama.ai/mcp/servers/badisimo99/clearstream-mcp/badges/score.svg)](https://glama.ai/mcp/servers/badisimo99/clearstream-mcp)
 [![Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.badisimo99/clearstream-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.badisimo99/clearstream-mcp)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/badisimo99/clearstream-apify-mcp-templates)
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.badisimo99%2Fclearstream--mcp-111827)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.badisimo99/clearstream-mcp)
 
 <a href="https://glama.ai/mcp/servers/badisimo99/clearstream-mcp">
@@ -21,10 +22,10 @@ Visit the [clearstream-mcp Glama MCP server listing](https://glama.ai/mcp/server
 
 ### Option 1 — Native OAuth Streamable-HTTP MCP (Recommended, Zero Local Setup)
 
-Connect directly from Claude, Cursor, Windsurf, or any Streamable-HTTP MCP client using the Apify OAuth endpoint for all 5 currently live public Store Actors:
+Connect directly from Claude, Cursor, Windsurf, or any Streamable-HTTP MCP client using the Apify OAuth endpoint for all 10 currently live public Store Actors:
 
 ```text
-https://mcp.apify.com/?tools=clearstream/youtube-transcript-chapters-mcp,clearstream/linkedin-jobs-realtime-api,clearstream/google-ads-transparency-api,clearstream/linkedin-company-scraper-api,clearstream/youtube-channel-search-api
+https://mcp.apify.com/?tools=clearstream/youtube-transcript-chapters-mcp,clearstream/linkedin-jobs-realtime-api,clearstream/google-ads-transparency-api,clearstream/linkedin-company-scraper-api,clearstream/youtube-channel-search-api,clearstream/sitemap-llms-markdown-crawler-api,clearstream/shopify-store-products-intel-api,clearstream/sec-edgar-filings-rag-api,clearstream/ats-tech-jobs-boards-api,clearstream/seo-technical-audit-ai-api
 ```
 
 ### Option 2 — Claude Desktop / Cursor Stdio via `npx` (GitHub)
@@ -49,7 +50,7 @@ You can optionally limit exposed tools via `CLEARSTREAM_ACTORS` (comma-separated
 
 ## Available MCP Tools (20)
 
-All prices are verified live Apify Store **FREE-tier** Pay-Per-Event rates (`/ 1k` items, `$0` on failed/empty items). Five Actors are **Live Now** on the public Apify Store; the remaining 15 are **Rolling Out Dec 9–11**.
+All prices are verified live Apify Store **FREE-tier** Pay-Per-Event rates (`/ 1k` items, `$0` on failed/empty items). **10 Actors are Live Now** on the public Apify Store; the remaining 10 are **Rolling Out Dec 10–11**.
 
 | Tool Name | Apify Actor (`clearstream/...`) | Status | Live Price (`/ 1k`) | Description |
 | --- | --- | --- | ---: | --- |
@@ -67,12 +68,12 @@ All prices are verified live Apify Store **FREE-tier** Pay-Per-Event rates (`/ 1
 | `youtube_shorts_viral` | [`youtube-shorts-viral-api`](https://apify.com/clearstream/youtube-shorts-viral-api) | Rolling Out Dec 9–11 | `$2.90` | Extract YouTube Shorts metadata, 10× viral outlier ratio & views/hour velocity |
 | `amazon_products_reviews` | [`amazon-reviews-products-api`](https://apify.com/clearstream/amazon-reviews-products-api) | Rolling Out Dec 9–11 | `$3.90` | Extract Amazon products, search, Best Sellers, deals & verified reviews (12 markets) |
 | `email_verifier_smtp_mx` | [`email-verifier-smtp-mx-api`](https://apify.com/clearstream/email-verifier-smtp-mx-api) | Rolling Out Dec 9–11 | `$0.69` | Verify emails with DNS MX/SPF/DMARC, enterprise gateway detection & optional SMTP probe (`enableSmtpCheck: false` default) |
-| `ats_tech_jobs_boards` | [`ats-tech-jobs-boards-api`](https://apify.com/clearstream/ats-tech-jobs-boards-api) | Rolling Out Dec 9–11 | `$3.50` | 6-in-1 ATS jobs API: Greenhouse, Lever, Ashby, Workable, SmartRecruiters & Remotive |
-| `appstore_googleplay_reviews` | [`appstore-googleplay-reviews-api`](https://apify.com/clearstream/appstore-googleplay-reviews-api) | Rolling Out Dec 9–11 | `$0.09` | Extract iOS App Store & Google Play reviews, crash/churn signals & app metadata |
-| `seo_technical_ai_audit` | [`seo-technical-audit-ai-api`](https://apify.com/clearstream/seo-technical-audit-ai-api) | Rolling Out Dec 9–11 | `$4.90` | Audit 67+ technical SEO, JSON-LD, 6 AI-bot `robots.txt` & `llms.txt` signals |
-| `sitemap_llm_markdown_crawler` | [`sitemap-llms-markdown-crawler-api`](https://apify.com/clearstream/sitemap-llms-markdown-crawler-api) | Rolling Out Dec 9–11 | `$2.90` | Crawl sitemaps & sites into clean LLM Markdown, auto `llms.txt` & RAG chunks |
-| `sec_edgar_filings_rag` | [`sec-edgar-filings-rag-api`](https://apify.com/clearstream/sec-edgar-filings-rag-api) | Rolling Out Dec 9–11 | `$2.25` | Fetch SEC EDGAR 10-K/10-Q/8-K/Form 4 XML insider trades, XBRL financial ratios & RAG |
-| `shopify_store_products_intel` | [`shopify-store-products-intel-api`](https://apify.com/clearstream/shopify-store-products-intel-api) | Rolling Out Dec 9–11 | `$0.79` | Extract Shopify catalogs, best-seller ranks, discounts, 45+ apps, pixels & store lead intel |
+| `ats_tech_jobs_boards` | [`ats-tech-jobs-boards-api`](https://apify.com/clearstream/ats-tech-jobs-boards-api) | **Live Now** | `$3.50` | 6-in-1 ATS jobs API: Greenhouse, Lever, Ashby, Workable, SmartRecruiters & Remotive |
+| `appstore_googleplay_reviews` | [`appstore-googleplay-reviews-api`](https://apify.com/clearstream/appstore-googleplay-reviews-api) | Rolling Out Dec 11 | `$0.09` | Extract iOS App Store & Google Play reviews, crash/churn signals & app metadata |
+| `seo_technical_ai_audit` | [`seo-technical-audit-ai-api`](https://apify.com/clearstream/seo-technical-audit-ai-api) | **Live Now** | `$4.90` | Audit 67+ technical SEO, JSON-LD, 6 AI-bot `robots.txt` & `llms.txt` signals |
+| `sitemap_llm_markdown_crawler` | [`sitemap-llms-markdown-crawler-api`](https://apify.com/clearstream/sitemap-llms-markdown-crawler-api) | **Live Now** | `$2.90` | Crawl sitemaps & sites into clean LLM Markdown, auto `llms.txt` & RAG chunks |
+| `sec_edgar_filings_rag` | [`sec-edgar-filings-rag-api`](https://apify.com/clearstream/sec-edgar-filings-rag-api) | **Live Now** | `$2.25` | Fetch SEC EDGAR 10-K/10-Q/8-K/Form 4 XML insider trades, XBRL financial ratios & RAG |
+| `shopify_store_products_intel` | [`shopify-store-products-intel-api`](https://apify.com/clearstream/shopify-store-products-intel-api) | **Live Now** | `$0.79` | Extract Shopify catalogs, best-seller ranks, discounts, 45+ apps, pixels & store lead intel |
 
 ## Architecture & Source Implementation
 
