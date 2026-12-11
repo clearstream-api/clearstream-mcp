@@ -89,7 +89,7 @@ export const CLEARSTREAM_TOOLS = [
     actorSlug: 'clearstream/youtube-comments-replies-api',
     title: 'YouTube Comments & Nested Replies',
     priceLabel: '$1.49/1k',
-    availability: 'Rolling Out Dec 9–11',
+    availability: 'Live Now',
     description: 'Extract YouTube video comments and nested reply threads with likes, creator hearts, pinned flags, and timestamps.',
     inputSchema: {
       type: 'object',
@@ -106,7 +106,7 @@ export const CLEARSTREAM_TOOLS = [
     actorSlug: 'clearstream/google-trends-realtime-api',
     title: 'Google Trends Real-Time API',
     priceLabel: '$4.50/1k',
-    availability: 'Rolling Out Dec 9–11',
+    availability: 'Live Now',
     description: 'Extract Google Trends interest over time, regional rankings, rising/top related queries, and daily trending RSS.',
     inputSchema: {
       type: 'object',
@@ -123,7 +123,7 @@ export const CLEARSTREAM_TOOLS = [
     actorSlug: 'clearstream/website-contact-tech-markdown-api',
     title: 'Website Contacts, Tech Stack & LLM Markdown',
     priceLabel: '$2.50/1k',
-    availability: 'Rolling Out Dec 9–11',
+    availability: 'Live Now',
     description: 'Crawl domains for emails, phones, social links, 40+ technology stack signatures, JSON-LD, and clean LLM Markdown.',
     inputSchema: {
       type: 'object',
@@ -139,7 +139,7 @@ export const CLEARSTREAM_TOOLS = [
     actorSlug: 'clearstream/google-news-realtime-api',
     title: 'Google News & Canonical URL Decoder',
     priceLabel: '$2.50/1k (+$1.00 decode)',
-    availability: 'Rolling Out Dec 9–11',
+    availability: 'Live Now',
     description: 'Fetch real-time Google News by query/timeframe and decode obfuscated Google News links into true publisher URLs.',
     inputSchema: {
       type: 'object',
@@ -156,7 +156,7 @@ export const CLEARSTREAM_TOOLS = [
     actorSlug: 'clearstream/linkedin-ad-library-api',
     title: 'LinkedIn Ad Library & EU Transparency',
     priceLabel: '$2.20/1k (+$0.80 detail)',
-    availability: 'Rolling Out Dec 9–11',
+    availability: 'Live Now',
     description: 'Scrape LinkedIn Ad Library creatives by advertiser or keyword with optional EU impressions, payer, and targeting details.',
     inputSchema: {
       type: 'object',
@@ -173,7 +173,7 @@ export const CLEARSTREAM_TOOLS = [
     actorSlug: 'clearstream/reddit-posts-comments-search-api',
     title: 'Reddit Posts, Comments & Search API',
     priceLabel: '$1.39/1k',
-    availability: 'Rolling Out Dec 9–11',
+    availability: 'Rolling Out Dec 11',
     description: 'Extract Reddit subreddit feeds, search results, nested comment trees, engagement velocity, and LLM Markdown without login.',
     inputSchema: {
       type: 'object',
@@ -191,7 +191,7 @@ export const CLEARSTREAM_TOOLS = [
     actorSlug: 'clearstream/youtube-shorts-viral-api',
     title: 'YouTube Shorts & Viral Velocity API',
     priceLabel: '$2.90/1k',
-    availability: 'Rolling Out Dec 9–11',
+    availability: 'Rolling Out Dec 11',
     description: 'Extract YouTube Shorts from channels, keyword search, or direct URLs with views/hour viral velocity and engagement ratios.',
     inputSchema: {
       type: 'object',
@@ -208,7 +208,7 @@ export const CLEARSTREAM_TOOLS = [
     actorSlug: 'clearstream/amazon-reviews-products-api',
     title: 'Amazon Products & Reviews API (No Login)',
     priceLabel: '$3.90/1k',
-    availability: 'Rolling Out Dec 9–11',
+    availability: 'Rolling Out Dec 11',
     description: 'Extract Amazon product details, prices, BSR, Prime status, variants, and customer reviews across 12 marketplaces.',
     inputSchema: {
       type: 'object',
@@ -225,7 +225,7 @@ export const CLEARSTREAM_TOOLS = [
     actorSlug: 'clearstream/email-verifier-smtp-mx-api',
     title: 'Email Verifier (MX, SPF, DMARC, SMTP, Catch-All)',
     priceLabel: '$0.69/1k',
-    availability: 'Rolling Out Dec 9–11',
+    availability: 'Rolling Out Dec 11',
     description: 'Verify bulk emails with RFC syntax, typo suggestions, disposable/role checks, live DNS MX/SPF/DMARC, provider fingerprinting, and optional SMTP probe.',
     inputSchema: {
       type: 'object',
@@ -245,7 +245,7 @@ export const CLEARSTREAM_TOOLS = [
     actorSlug: 'clearstream/ats-tech-jobs-boards-api',
     title: '6-in-1 ATS Tech Jobs Boards API',
     priceLabel: '$3.50/1k',
-    availability: 'Rolling Out Dec 9–11',
+    availability: 'Live Now',
     description: 'Pull live direct-from-company ATS job openings and salary bands from 6 public ATS boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, and Remotive) with clean Markdown descriptions.',
     inputSchema: {
       type: 'object',
@@ -267,7 +267,7 @@ export const CLEARSTREAM_TOOLS = [
     actorSlug: 'clearstream/appstore-googleplay-reviews-api',
     title: 'Apple App Store & Google Play Reviews API',
     priceLabel: '$0.09/1k',
-    availability: 'Rolling Out Dec 9–11',
+    availability: 'Rolling Out Dec 11',
     description: 'Extract unified app metadata, ratings, and customer reviews with NPS buckets from both Apple App Store and Google Play Store.',
     inputSchema: {
       type: 'object',
@@ -284,7 +284,7 @@ export const CLEARSTREAM_TOOLS = [
     actorSlug: 'clearstream/seo-technical-audit-ai-api',
     title: 'Technical SEO, Schema & AI-Search (GEO) Audit API',
     priceLabel: '$4.90/1k',
-    availability: 'Rolling Out Dec 9–11',
+    availability: 'Live Now',
     description: 'Run 50+ signal technical SEO & AI-search readiness audits (meta, canonicals, JSON-LD, headers, robots.txt AI bots, sitemap, llms.txt) with 0-100 grades.',
     inputSchema: {
       type: 'object',
@@ -299,7 +299,7 @@ export const CLEARSTREAM_TOOLS = [
     actorSlug: 'clearstream/sitemap-llms-markdown-crawler-api',
     title: 'Website Sitemap & LLM Markdown RAG Crawler',
     priceLabel: '$2.90/1k',
-    availability: 'Rolling Out Dec 9–11',
+    availability: 'Live Now',
     description: 'Crawl documentation/blogs via sitemap or links into clean LLM Markdown, overlapping RAG chunks, SHA-256 hashes, and llms.txt entries.',
     inputSchema: {
       type: 'object',
@@ -316,7 +316,7 @@ export const CLEARSTREAM_TOOLS = [
     actorSlug: 'clearstream/sec-edgar-filings-rag-api',
     title: 'SEC EDGAR Filings, XBRL Financials & RAG API',
     priceLabel: '$2.25/1k',
-    availability: 'Rolling Out Dec 9–11',
+    availability: 'Live Now',
     description: 'Fetch live US SEC EDGAR 10-K, 10-Q, 8-K, Form 4, and 13F filings plus XBRL financial statements and optional clean Markdown/RAG chunks.',
     inputSchema: {
       type: 'object',
@@ -334,7 +334,7 @@ export const CLEARSTREAM_TOOLS = [
     actorSlug: 'clearstream/shopify-store-products-intel-api',
     title: 'Shopify Store Products, Apps & Competitor Intel',
     priceLabel: '$0.79/1k',
-    availability: 'Rolling Out Dec 9–11',
+    availability: 'Live Now',
     description: 'Extract public Shopify product catalogs, variants, discounts, theme name, 45+ installed apps, and marketing pixels.',
     inputSchema: {
       type: 'object',

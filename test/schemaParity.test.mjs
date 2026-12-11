@@ -49,6 +49,16 @@ const LIVE_PUBLIC_ACTORS = [
   'clearstream/google-ads-transparency-api',
   'clearstream/linkedin-company-scraper-api',
   'clearstream/youtube-channel-search-api',
+  'clearstream/sitemap-llms-markdown-crawler-api',
+  'clearstream/shopify-store-products-intel-api',
+  'clearstream/sec-edgar-filings-rag-api',
+  'clearstream/ats-tech-jobs-boards-api',
+  'clearstream/seo-technical-audit-ai-api',
+  'clearstream/youtube-comments-replies-api',
+  'clearstream/google-trends-realtime-api',
+  'clearstream/website-contact-tech-markdown-api',
+  'clearstream/google-news-realtime-api',
+  'clearstream/linkedin-ad-library-api',
 ];
 
 const BROKEN_NPX_RE = /(?:"-y",\s*"clearstream-mcp"|npx\s+-y\s+clearstream-mcp\b)/;
