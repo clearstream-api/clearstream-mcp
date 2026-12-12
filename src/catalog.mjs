@@ -173,7 +173,7 @@ export const CLEARSTREAM_TOOLS = [
     actorSlug: 'clearstream/reddit-posts-comments-search-api',
     title: 'Reddit Posts, Comments & Search API',
     priceLabel: '$1.39/1k',
-    availability: 'Rolling Out Dec 11',
+    availability: 'Live Now',
     description: 'Extract Reddit subreddit feeds, search results, nested comment trees, engagement velocity, and LLM Markdown without login.',
     inputSchema: {
       type: 'object',
@@ -191,7 +191,7 @@ export const CLEARSTREAM_TOOLS = [
     actorSlug: 'clearstream/youtube-shorts-viral-api',
     title: 'YouTube Shorts & Viral Velocity API',
     priceLabel: '$2.90/1k',
-    availability: 'Rolling Out Dec 11',
+    availability: 'Live Now',
     description: 'Extract YouTube Shorts from channels, keyword search, or direct URLs with views/hour viral velocity and engagement ratios.',
     inputSchema: {
       type: 'object',
@@ -208,7 +208,7 @@ export const CLEARSTREAM_TOOLS = [
     actorSlug: 'clearstream/amazon-reviews-products-api',
     title: 'Amazon Products & Reviews API (No Login)',
     priceLabel: '$3.90/1k',
-    availability: 'Rolling Out Dec 11',
+    availability: 'Live Now',
     description: 'Extract Amazon product details, prices, BSR, Prime status, variants, and customer reviews across 12 marketplaces.',
     inputSchema: {
       type: 'object',
@@ -225,7 +225,7 @@ export const CLEARSTREAM_TOOLS = [
     actorSlug: 'clearstream/email-verifier-smtp-mx-api',
     title: 'Email Verifier (MX, SPF, DMARC, SMTP, Catch-All)',
     priceLabel: '$0.69/1k',
-    availability: 'Rolling Out Dec 11',
+    availability: 'Live Now',
     description: 'Verify bulk emails with RFC syntax, typo suggestions, disposable/role checks, live DNS MX/SPF/DMARC, provider fingerprinting, and optional SMTP probe.',
     inputSchema: {
       type: 'object',
@@ -267,7 +267,7 @@ export const CLEARSTREAM_TOOLS = [
     actorSlug: 'clearstream/appstore-googleplay-reviews-api',
     title: 'Apple App Store & Google Play Reviews API',
     priceLabel: '$0.09/1k',
-    availability: 'Rolling Out Dec 11',
+    availability: 'Live Now',
     description: 'Extract unified app metadata, ratings, and customer reviews with NPS buckets from both Apple App Store and Google Play Store.',
     inputSchema: {
       type: 'object',

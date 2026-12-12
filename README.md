@@ -22,10 +22,10 @@ Visit the [clearstream-mcp Glama MCP server listing](https://glama.ai/mcp/server
 
 ### Option 1 — Native OAuth Streamable-HTTP MCP (Recommended, Zero Local Setup)
 
-Connect directly from Claude, Cursor, Windsurf, or any Streamable-HTTP MCP client using the Apify OAuth endpoint for all **15 currently live public Store Actors**:
+Connect directly from Claude, Cursor, Windsurf, or any Streamable-HTTP MCP client using the Apify OAuth endpoint for all **20 live public Store Actors**:
 
 ```text
-https://mcp.apify.com/?tools=clearstream/youtube-transcript-chapters-mcp,clearstream/linkedin-jobs-realtime-api,clearstream/google-ads-transparency-api,clearstream/linkedin-company-scraper-api,clearstream/youtube-channel-search-api,clearstream/sitemap-llms-markdown-crawler-api,clearstream/shopify-store-products-intel-api,clearstream/sec-edgar-filings-rag-api,clearstream/ats-tech-jobs-boards-api,clearstream/seo-technical-audit-ai-api,clearstream/youtube-comments-replies-api,clearstream/google-trends-realtime-api,clearstream/website-contact-tech-markdown-api,clearstream/google-news-realtime-api,clearstream/linkedin-ad-library-api
+https://mcp.apify.com/?tools=clearstream/youtube-transcript-chapters-mcp,clearstream/linkedin-jobs-realtime-api,clearstream/google-ads-transparency-api,clearstream/linkedin-company-scraper-api,clearstream/youtube-channel-search-api,clearstream/sitemap-llms-markdown-crawler-api,clearstream/shopify-store-products-intel-api,clearstream/sec-edgar-filings-rag-api,clearstream/ats-tech-jobs-boards-api,clearstream/seo-technical-audit-ai-api,clearstream/youtube-comments-replies-api,clearstream/google-trends-realtime-api,clearstream/website-contact-tech-markdown-api,clearstream/google-news-realtime-api,clearstream/linkedin-ad-library-api,clearstream/reddit-posts-comments-search-api,clearstream/youtube-shorts-viral-api,clearstream/amazon-reviews-products-api,clearstream/email-verifier-smtp-mx-api,clearstream/appstore-googleplay-reviews-api
 ```
 
 ### Option 2 — Claude Code / Claude Desktop / Cursor Stdio via `npx` (npm)
@@ -61,7 +61,7 @@ You can optionally limit exposed tools via `CLEARSTREAM_ACTORS` (comma-separated
 
 ## Available MCP Tools (20)
 
-All prices are verified live Apify Store **FREE-tier** Pay-Per-Event rates (`/ 1k` items, `$0` on failed/empty items). **15 Actors are Live Now** on the public Apify Store; the final 5 are **Rolling Out Dec 11**.
+All prices are verified live Apify Store **FREE-tier** Pay-Per-Event rates (`/ 1k` items, `$0` on failed/empty items). **All 20 Actors are Live Now** on the public Apify Store.
 
 | Tool Name | Apify Actor (`clearstream/...`) | Status | Live Price (`/ 1k`) | Description |
 | --- | --- | --- | ---: | --- |
@@ -75,12 +75,12 @@ All prices are verified live Apify Store **FREE-tier** Pay-Per-Event rates (`/ 1
 | `website_contacts_tech_markdown` | [`website-contact-tech-markdown-api`](https://apify.com/clearstream/website-contact-tech-markdown-api) | **Live Now** | `$2.50` | Extract website emails, phones, socials, 40+ tech stack, A+..D lead score & LLM Markdown |
 | `google_news_realtime` | [`google-news-realtime-api`](https://apify.com/clearstream/google-news-realtime-api) | **Live Now** | `$2.50` (`+$1.00` decode) | Search Google News with crisis/event classification and canonical publisher URL decoding |
 | `linkedin_ad_library` | [`linkedin-ad-library-api`](https://apify.com/clearstream/linkedin-ad-library-api) | **Live Now** | `$2.20` (`+$0.80` detail) | Extract LinkedIn Ad Library creatives, EU transparency impressions & B2B spend bands |
-| `reddit_posts_comments_search` | [`reddit-posts-comments-search-api`](https://apify.com/clearstream/reddit-posts-comments-search-api) | Rolling Out Dec 11 | `$1.39` | Extract Reddit posts, nested comments, pain points & buyer-intent signals (no login) |
-| `youtube_shorts_viral` | [`youtube-shorts-viral-api`](https://apify.com/clearstream/youtube-shorts-viral-api) | Rolling Out Dec 11 | `$2.90` | Extract YouTube Shorts metadata, 10× viral outlier ratio & views/hour velocity |
-| `amazon_products_reviews` | [`amazon-reviews-products-api`](https://apify.com/clearstream/amazon-reviews-products-api) | Rolling Out Dec 11 | `$3.90` | Extract Amazon products, search, Best Sellers, deals & verified reviews (12 markets) |
-| `email_verifier_smtp_mx` | [`email-verifier-smtp-mx-api`](https://apify.com/clearstream/email-verifier-smtp-mx-api) | Rolling Out Dec 11 | `$0.69` | Verify emails with DNS MX/SPF/DMARC, enterprise gateway detection & optional SMTP probe (`enableSmtpCheck: false` default) |
+| `reddit_posts_comments_search` | [`reddit-posts-comments-search-api`](https://apify.com/clearstream/reddit-posts-comments-search-api) | **Live Now** | `$1.39` | Extract Reddit posts, nested comments, pain points & buyer-intent signals (no login) |
+| `youtube_shorts_viral` | [`youtube-shorts-viral-api`](https://apify.com/clearstream/youtube-shorts-viral-api) | **Live Now** | `$2.90` | Extract YouTube Shorts metadata, 10× viral outlier ratio & views/hour velocity |
+| `amazon_products_reviews` | [`amazon-reviews-products-api`](https://apify.com/clearstream/amazon-reviews-products-api) | **Live Now** | `$3.90` | Extract Amazon products, search, Best Sellers, deals & verified reviews (12 markets) |
+| `email_verifier_smtp_mx` | [`email-verifier-smtp-mx-api`](https://apify.com/clearstream/email-verifier-smtp-mx-api) | **Live Now** | `$0.69` | Verify emails with DNS MX/SPF/DMARC, enterprise gateway detection & optional SMTP probe (`enableSmtpCheck: false` default) |
 | `ats_tech_jobs_boards` | [`ats-tech-jobs-boards-api`](https://apify.com/clearstream/ats-tech-jobs-boards-api) | **Live Now** | `$3.50` | 6-in-1 ATS jobs API: Greenhouse, Lever, Ashby, Workable, SmartRecruiters & Remotive |
-| `appstore_googleplay_reviews` | [`appstore-googleplay-reviews-api`](https://apify.com/clearstream/appstore-googleplay-reviews-api) | Rolling Out Dec 11 | `$0.09` | Extract iOS App Store & Google Play reviews, crash/churn signals & app metadata |
+| `appstore_googleplay_reviews` | [`appstore-googleplay-reviews-api`](https://apify.com/clearstream/appstore-googleplay-reviews-api) | **Live Now** | `$0.09` | Extract iOS App Store & Google Play reviews, crash/churn signals & app metadata |
 | `seo_technical_ai_audit` | [`seo-technical-audit-ai-api`](https://apify.com/clearstream/seo-technical-audit-ai-api) | **Live Now** | `$4.90` | Audit 67+ technical SEO, JSON-LD, 6 AI-bot `robots.txt` & `llms.txt` signals |
 | `sitemap_llm_markdown_crawler` | [`sitemap-llms-markdown-crawler-api`](https://apify.com/clearstream/sitemap-llms-markdown-crawler-api) | **Live Now** | `$2.90` | Crawl sitemaps & sites into clean LLM Markdown, auto `llms.txt` & RAG chunks |
 | `sec_edgar_filings_rag` | [`sec-edgar-filings-rag-api`](https://apify.com/clearstream/sec-edgar-filings-rag-api) | **Live Now** | `$2.25` | Fetch SEC EDGAR 10-K/10-Q/8-K/Form 4 XML insider trades, XBRL financial ratios & RAG |

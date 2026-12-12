@@ -59,6 +59,11 @@ const LIVE_PUBLIC_ACTORS = [
   'clearstream/website-contact-tech-markdown-api',
   'clearstream/google-news-realtime-api',
   'clearstream/linkedin-ad-library-api',
+  'clearstream/reddit-posts-comments-search-api',
+  'clearstream/youtube-shorts-viral-api',
+  'clearstream/amazon-reviews-products-api',
+  'clearstream/email-verifier-smtp-mx-api',
+  'clearstream/appstore-googleplay-reviews-api',
 ];
 
 const BROKEN_NPX_RE = /(?:"-y",\s*"clearstream-mcp"|npx\s+-y\s+clearstream-mcp\b)/;
