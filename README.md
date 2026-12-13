@@ -1,6 +1,6 @@
 # clearstream-mcp
 
-Zero-dependency Node.js **Model Context Protocol (MCP)** server (`stdio` JSON-RPC 2.0, `2025-03-26` / `2024-11-05`) exposing **20 real-time pure-HTTP web extraction, research, and verification tools** (`$0.09–$4.90 / 1k`, `$0` billed on failed/empty items) backed by the Apify REST API.
+Zero-dependency Node.js **Model Context Protocol (MCP)** server (`stdio` JSON-RPC 2.0, `2025-03-26` / `2024-11-05`) exposing **20 real-time pure-HTTP web extraction, research, and verification tools** (`$0.09–$4.50 / 1k`, `$0` billed on failed/empty items) backed by the Apify REST API — **with 5 tools working immediately with ZERO API key** (`seo_technical_ai_audit`, `shopify_store_products_intel`, `sec_edgar_filings_rag`, `email_verifier_smtp_mx`, `ats_tech_jobs_boards`).
 
 [![Glama MCP Server Score](https://glama.ai/mcp/servers/clearstream-api/clearstream-mcp/badges/score.svg)](https://glama.ai/mcp/servers/clearstream-api/clearstream-mcp)
 [![Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.clearstream-api/clearstream-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.clearstream-api/clearstream-mcp)
@@ -28,12 +28,15 @@ Connect directly from Claude, Cursor, Windsurf, or any Streamable-HTTP MCP clien
 https://mcp.apify.com/?tools=clearstream/youtube-transcript-chapters-mcp,clearstream/linkedin-jobs-realtime-api,clearstream/google-ads-transparency-api,clearstream/linkedin-company-scraper-api,clearstream/youtube-channel-search-api,clearstream/sitemap-llms-markdown-crawler-api,clearstream/shopify-store-products-intel-api,clearstream/sec-edgar-filings-rag-api,clearstream/ats-tech-jobs-boards-api,clearstream/seo-technical-audit-ai-api,clearstream/youtube-comments-replies-api,clearstream/google-trends-realtime-api,clearstream/website-contact-tech-markdown-api,clearstream/google-news-realtime-api,clearstream/linkedin-ad-library-api,clearstream/reddit-posts-comments-search-api,clearstream/youtube-shorts-viral-api,clearstream/amazon-reviews-products-api,clearstream/email-verifier-smtp-mx-api,clearstream/appstore-googleplay-reviews-api
 ```
 
-### Option 2 — Claude Code / Claude Desktop / Cursor Stdio via `npx` (npm)
+### Option 2 — Claude Code / Claude Desktop / Cursor Stdio via `npx` (Works Immediately With Zero API Key!)
 
-Requires Node.js `>= 20` and a free Apify API token (`$5/mo` free usage at [console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)):
+Requires Node.js `>= 20`. **5 core tools run live immediately with zero `APIFY_TOKEN`** (`seo_technical_ai_audit`, `shopify_store_products_intel`, `sec_edgar_filings_rag`, `email_verifier_smtp_mx`, `ats_tech_jobs_boards`). Add a free `APIFY_TOKEN` (`$5/mo` free usage, no card required, at [console.apify.com/settings/integrations](https://console.apify.com/settings/integrations)) to unlock bulk cloud runs and all **20** scrapers:
 
 ```bash
-# Claude Code one-liner:
+# Try right now with zero API key in Claude Code:
+claude mcp add clearstream -- npx -y clearstream-mcp
+
+# Or unlock all 20 cloud scrapers ($5/mo free Apify credit):
 claude mcp add clearstream -e APIFY_TOKEN=YOUR_APIFY_TOKEN -- npx -y clearstream-mcp
 ```
 
@@ -55,8 +58,10 @@ Or add to Claude Desktop / Cursor / Windsurf `mcp.json`:
 
 You can optionally limit exposed tools via `CLEARSTREAM_ACTORS` (comma-separated tool names or actor slugs, e.g. `"youtube_transcript_rag,linkedin_jobs_search"`).
 
-**Also available for n8n & AI Agent Skills:**
-- **n8n Community Node (npm):** `n8n-nodes-clearstream` ([npm](https://www.npmjs.com/package/n8n-nodes-clearstream) · [GitHub](https://github.com/clearstream-api/n8n-nodes-clearstream) · [Ready-to-import workflows](https://github.com/clearstream-api/clearstream-apify-mcp-templates))
+**Also available for Python, GitHub Actions, n8n & AI Agent Skills:**
+- **PyPI Python CLI & 20-Actor SDK (`0` deps):** `pip install clearstream-data` ([PyPI](https://pypi.org/project/clearstream-data/))
+- **5 Official GitHub Marketplace Actions (`0` deps):** [GEO/SEO Audit](https://github.com/marketplace/actions/ai-search-geo-llms-txt-technical-seo-audit) · [Shopify Spy](https://github.com/marketplace/actions/shopify-store-app-stack-price-monitor) · [Email DNS Audit](https://github.com/marketplace/actions/email-dns-dmarc-spf-deliverability-audit) · [SEC EDGAR Watch](https://github.com/marketplace/actions/sec-edgar-form-4-insider-8-k-10-k-monitor) · [ATS Jobs Monitor](https://github.com/marketplace/actions/greenhouse-lever-ashby-ats-jobs-monitor)
+- **n8n Community Node & Official Workflow `#24701`:** `n8n-nodes-clearstream` ([npm](https://www.npmjs.com/package/n8n-nodes-clearstream) · [Workflow #24701](https://n8n.io/workflows/24701) · [Templates](https://github.com/clearstream-api/clearstream-apify-mcp-templates))
 - **Claude Code / Codex / Cursor Agent Skills:** `npx skills add clearstream-api/clearstream-agent-skills` ([GitHub](https://github.com/clearstream-api/clearstream-agent-skills))
 
 ## Available MCP Tools (20)
@@ -81,7 +86,7 @@ All prices are verified live Apify Store **FREE-tier** Pay-Per-Event rates (`/ 1
 | `email_verifier_smtp_mx` | [`email-verifier-smtp-mx-api`](https://apify.com/clearstream/email-verifier-smtp-mx-api) | **Live Now** | `$0.69` | Verify emails with DNS MX/SPF/DMARC, enterprise gateway detection & optional SMTP probe (`enableSmtpCheck: false` default) |
 | `ats_tech_jobs_boards` | [`ats-tech-jobs-boards-api`](https://apify.com/clearstream/ats-tech-jobs-boards-api) | **Live Now** | `$3.50` | 6-in-1 ATS jobs API: Greenhouse, Lever, Ashby, Workable, SmartRecruiters & Remotive |
 | `appstore_googleplay_reviews` | [`appstore-googleplay-reviews-api`](https://apify.com/clearstream/appstore-googleplay-reviews-api) | **Live Now** | `$0.09` | Extract iOS App Store & Google Play reviews, crash/churn signals & app metadata |
-| `seo_technical_ai_audit` | [`seo-technical-audit-ai-api`](https://apify.com/clearstream/seo-technical-audit-ai-api) | **Live Now** | `$4.90` | Audit 67+ technical SEO, JSON-LD, 6 AI-bot `robots.txt` & `llms.txt` signals |
+| `seo_technical_ai_audit` | [`seo-technical-audit-ai-api`](https://apify.com/clearstream/seo-technical-audit-ai-api) | **Live Now (Free Local Preview)** | `$3.90` | Audit 67+ technical SEO, JSON-LD, 6 AI-bot `robots.txt` & `llms.txt` signals |
 | `sitemap_llm_markdown_crawler` | [`sitemap-llms-markdown-crawler-api`](https://apify.com/clearstream/sitemap-llms-markdown-crawler-api) | **Live Now** | `$2.90` | Crawl sitemaps & sites into clean LLM Markdown, auto `llms.txt` & RAG chunks |
 | `sec_edgar_filings_rag` | [`sec-edgar-filings-rag-api`](https://apify.com/clearstream/sec-edgar-filings-rag-api) | **Live Now** | `$2.25` | Fetch SEC EDGAR 10-K/10-Q/8-K/Form 4 XML insider trades, XBRL financial ratios & RAG |
 | `shopify_store_products_intel` | [`shopify-store-products-intel-api`](https://apify.com/clearstream/shopify-store-products-intel-api) | **Live Now** | `$0.79` | Extract Shopify catalogs, best-seller ranks, discounts, 45+ apps, pixels & store lead intel |

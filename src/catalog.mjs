@@ -283,7 +283,7 @@ export const CLEARSTREAM_TOOLS = [
     toolName: 'seo_technical_ai_audit',
     actorSlug: 'clearstream/seo-technical-audit-ai-api',
     title: 'Technical SEO, Schema & AI-Search (GEO) Audit API',
-    priceLabel: '$4.90/1k',
+    priceLabel: '$3.90/1k',
     availability: 'Live Now',
     description: 'Run 50+ signal technical SEO & AI-search readiness audits (meta, canonicals, JSON-LD, headers, robots.txt AI bots, sitemap, llms.txt) with 0-100 grades.',
     inputSchema: {

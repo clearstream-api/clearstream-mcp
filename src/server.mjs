@@ -1,8 +1,9 @@
 import { CLEARSTREAM_TOOLS } from './catalog.mjs';
+import { FREE_PREVIEW_TOOL_NAMES, runFreeLocalPreview } from './freePreview.mjs';
 
 export const SERVER_INFO = {
   name: 'clearstream-mcp',
-  version: '1.3.0',
+  version: '1.4.0',
 };
 
 export const MAX_DUPLICATED_STRUCTURED_BYTES = 256 * 1024; // Avoid 3x RAM duplication on large MCP responses
@@ -81,7 +82,7 @@ export async function handleMcpMessage(msg, options = {}) {
           capabilities: { tools: { listChanged: false } },
           serverInfo: SERVER_INFO,
           instructions:
-            'Clearstream MCP Server provides 20 fast, pure-HTTP Apify data extraction APIs ($0.09–$4.90/1k). Call any tool with structured arguments; failed/empty items are never billed.',
+            'Clearstream MCP Server provides 20 fast, pure-HTTP Apify data extraction APIs ($0.09–$4.50/1k, $0 on failed/empty items). 5 tools work immediately with ZERO APIFY_TOKEN in free local preview mode (seo_technical_ai_audit, shopify_store_products_intel, sec_edgar_filings_rag, email_verifier_smtp_mx, ats_tech_jobs_boards); set APIFY_TOKEN ($5/mo free credit) to unlock bulk cloud runs and all 20 scrapers.',
         },
       };
 
@@ -119,9 +120,45 @@ export async function handleMcpMessage(msg, options = {}) {
         };
       }
       try {
-        const items = await callApifyActor(tool.actorSlug, msg.params?.arguments ?? {}, options);
+        const token = options.token ?? process.env.APIFY_TOKEN;
+        const hasToken = Boolean(token && token.trim());
+        let items;
+        let executionMode = 'apify_cloud';
+
+        if (!hasToken) {
+          const preview = await runFreeLocalPreview(tool.toolName, msg.params?.arguments ?? {}, options);
+          if (preview) {
+            items = preview.items;
+            executionMode = 'free_local_preview';
+          } else {
+            return {
+              jsonrpc: '2.0',
+              id: msg.id,
+              result: {
+                content: [
+                  {
+                    type: 'text',
+                    text: JSON.stringify({
+                      ok: false,
+                      actor: tool.actorSlug,
+                      error: `Missing APIFY_TOKEN for cloud actor ${tool.actorSlug} (${tool.priceLabel}). Get a free token ($5/mo credit, no card required) at https://console.apify.com/settings/integrations or try free on the web at https://apify.com/${tool.actorSlug}`,
+                      tryFreeUrl: `https://apify.com/${tool.actorSlug}`,
+                      getFreeTokenUrl: 'https://console.apify.com/settings/integrations',
+                      freeNoKeyToolsAvailableNow: FREE_PREVIEW_TOOL_NAMES,
+                    }),
+                  },
+                ],
+                isError: true,
+              },
+            };
+          }
+        } else {
+          items = await callApifyActor(tool.actorSlug, msg.params?.arguments ?? {}, options);
+        }
+
         const payload = {
           ok: true,
+          mode: executionMode,
           actor: tool.actorSlug,
           itemCount: Array.isArray(items) ? items.length : 1,
           items: Array.isArray(items) ? items : [items],

@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.clearstream-api/clearstream-mcp",
   "title": "ClearStream Real-Time Web Data MCP",
-  "description": "20 pure-HTTP 256MB web data & MCP APIs ($0.09-$4.90/1k, 100x faster): YouTube, LinkedIn, Ads & more.",
-  "version": "1.3.0",
+  "description": "20 pure-HTTP web scrapers ($0.09-$4.50/1k) + 5 free zero-key tools (SEO, Shopify, SEC, DNS, ATS).",
+  "version": "1.4.0",
   "websiteUrl": "https://apify.com/clearstream",
   "repository": {
     "url": "https://github.com/clearstream-api/clearstream-mcp",
@@ -13,15 +13,15 @@
     {
       "registryType": "npm",
       "identifier": "clearstream-mcp",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "transport": {
         "type": "stdio"
       },
       "environmentVariables": [
         {
           "name": "APIFY_TOKEN",
-          "description": "Apify API token (free accounts include $5/mo credit at https://console.apify.com/settings/integrations)",
-          "isRequired": true,
+          "description": "Optional for 5 free local preview tools (SEO, Shopify, SEC EDGAR, Email DNS, ATS). Required for bulk/cloud runs across all 20 scrapers ($5/mo free credit at https://console.apify.com/settings/integrations).",
+          "isRequired": false,
           "isSecret": true
         }
       ]
