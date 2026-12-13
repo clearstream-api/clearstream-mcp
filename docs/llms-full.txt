@@ -20,6 +20,7 @@
 - [clearstream-data Python CLI & 20-Actor SDK (PyPI)](https://pypi.org/project/clearstream-data/): Zero-dependency Python CLI (`pip install clearstream-data` / `uvx clearstream-data`) with free GEO/llms.txt audit, Shopify spy, SEC EDGAR Form 4 lookup & LangChain SDK.
 - [AI Search (GEO) & Technical SEO Audit — GitHub Marketplace Action](https://github.com/marketplace/actions/ai-search-geo-llms-txt-technical-seo-audit): Free zero-key CI `--min-score` gate + bulk Apify mode (`npx llms-txt-geo-audit`).
 - [Shopify Store App Stack & Price Monitor — GitHub Marketplace Action](https://github.com/marketplace/actions/shopify-store-app-stack-price-monitor): Free zero-key Shopify theme, 26+ apps/pixels & price inspector (`npx shopify-store-spy`).
+- [Email DNS & DMARC/SPF Deliverability Audit — CLI & GitHub Action (`email-dns-audit@1.0.0`)](https://github.com/clearstream-api/email-dns-audit): Free zero-dependency MX, SPF RFC 7208 10-lookup, DMARC, MTA-STS & BIMI CI gate (`npx email-dns-audit`, `uses: clearstream-api/email-dns-audit@v1`).
 - [Official n8n Workflow #24701](https://n8n.io/workflows/24701): Track Shopify competitor deals with Apify, Google Sheets and Slack.
 - [ClearStream Apify Store Profile (20 Live Actors)](https://apify.com/clearstream): Every free Apify account includes $5/mo complimentary credit.
 
