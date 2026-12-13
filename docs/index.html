@@ -3,23 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clearstream Data APIs &amp; MCP Server — 20 Pure-HTTP 256 MB Apify Tools ($0.09–$4.90/1k)</title>
-<meta name="description" content="20 pure-HTTP, 256 MB RAM, zero-login web data APIs and MCP tools for AI agents, n8n, Python, and RAG: YouTube transcripts, LinkedIn jobs & companies, Google Ads, Shopify, SEC EDGAR, SEO/GEO audit & more.">
+<title>Clearstream Data APIs &amp; MCP Server — 20 Pure-HTTP 256 MB Apify Scrapers ($0.09–$4.50/1k)</title>
+<meta name="description" content="20 pure-HTTP, 256 MB RAM, zero-login web scrapers, Apify APIs, and MCP tools for AI agents, Clay, Make, n8n, LangChain, CrewAI, and Python — up to 4x cheaper than #1 Apify Store rivals.">
 <style>
-  :root { --bg:#0b0f17; --card:#121926; --border:#233046; --text:#e6edf7; --muted:#8fa3bf; --accent:#38bdf8; --green:#34d399; }
+  :root { --bg:#0b0f17; --card:#121926; --card2:#0e1522; --border:#233046; --text:#e6edf7; --muted:#8fa3bf; --accent:#38bdf8; --green:#34d399; --amber:#fbbf24; }
   * { box-sizing: border-box; }
   body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
-  .wrap { max-width:1100px; margin:0 auto; padding:40px 20px 80px; }
+  .wrap { max-width:1120px; margin:0 auto; padding:40px 20px 80px; }
   .badge { display:inline-block; background:#0f2942; color:var(--accent); border:1px solid #1e4b75; padding:4px 12px; border-radius:999px; font-size:13px; font-weight:600; margin-bottom:14px; }
   h1 { font-size:clamp(28px,4vw,44px); margin:0 0 12px; letter-spacing:-0.02em; }
-  .lead { font-size:18px; color:var(--muted); max-width:780px; margin:0 0 24px; }
-  .cta-row { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:36px; }
-  .btn { display:inline-block; padding:12px 20px; border-radius:10px; text-decoration:none; font-weight:600; font-size:15px; border:1px solid var(--border); color:var(--text); background:var(--card); }
+  h2 { font-size:22px; margin:38px 0 12px; letter-spacing:-0.01em; }
+  .lead { font-size:17.5px; color:var(--muted); max-width:820px; margin:0 0 24px; }
+  .cta-row { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:32px; }
+  .btn { display:inline-block; padding:11px 18px; border-radius:10px; text-decoration:none; font-weight:600; font-size:14.5px; border:1px solid var(--border); color:var(--text); background:var(--card); cursor:pointer; }
   .btn.primary { background:var(--accent); color:#06121f; border-color:var(--accent); }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px; margin-bottom:36px; }
+  .btn.green { background:var(--green); color:#042015; border-color:var(--green); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:14px; margin-bottom:32px; }
   .box { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:18px; }
   .box h3 { margin:0 0 8px; font-size:15px; color:var(--accent); }
   pre { background:#070b12; border:1px solid var(--border); border-radius:8px; padding:12px; overflow:auto; font-size:12.5px; color:#cbd5e1; margin:8px 0 0; }
+  .calc { background:linear-gradient(180deg, #10192a 0%, #0d1522 100%); border:1px solid #284166; border-radius:14px; padding:22px; margin-bottom:32px; }
+  .calc-grid { display:grid; grid-template-columns:1.2fr 1fr; gap:20px; align-items:center; }
+  @media (max-width: 780px) { .calc-grid { grid-template-columns:1fr; } }
+  .calc label { display:block; font-size:13px; color:var(--muted); margin-bottom:6px; font-weight:600; }
+  .calc select, .calc input[type=range] { width:100%; }
+  .calc select { background:#070b12; border:1px solid var(--border); color:var(--text); padding:10px 12px; border-radius:8px; font-size:14px; margin-bottom:14px; }
+  .stat-row { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-bottom:14px; }
+  .stat { background:#080d16; border:1px solid var(--border); border-radius:10px; padding:12px; }
+  .stat .k { font-size:11.5px; color:var(--muted); text-transform:uppercase; }
+  .stat .v { font-size:21px; font-weight:700; margin-top:4px; }
+  .stat .v.save { color:var(--green); }
+  .tabs { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
+  .tab { background:var(--card2); border:1px solid var(--border); color:var(--muted); padding:8px 14px; border-radius:8px; cursor:pointer; font-size:13.5px; font-weight:600; }
+  .tab.active { background:#112c47; color:var(--accent); border-color:var(--accent); }
+  .panel { display:none; }
+  .panel.active { display:block; }
   .table-wrap { overflow-x:auto; background:var(--card); border:1px solid var(--border); border-radius:12px; }
   table { width:100%; border-collapse:collapse; font-size:14px; }
   th, td { text-align:left; padding:12px 14px; border-bottom:1px solid var(--border); }
@@ -27,86 +45,233 @@
   tr:last-child td { border-bottom:none; }
   a { color:var(--accent); }
   .live { display:inline-block; background:#063729; color:var(--green); padding:2px 8px; border-radius:6px; font-size:12px; font-weight:600; }
-  .soon { display:inline-block; background:#1e293b; color:#94a3b8; padding:2px 8px; border-radius:6px; font-size:12px; font-weight:600; }
   .price { font-weight:700; color:#f8fafc; white-space:nowrap; }
   .filter { margin:0 0 14px; display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
-  input[type=search] { background:var(--card); border:1px solid var(--border); color:var(--text); padding:10px 14px; border-radius:8px; width:320px; max-width:100%; font-size:14px; }
+  input[type=search] { background:var(--card); border:1px solid var(--border); color:var(--text); padding:10px 14px; border-radius:8px; width:340px; max-width:100%; font-size:14px; }
   footer { margin-top:44px; color:var(--muted); font-size:13px; border-top:1px solid var(--border); padding-top:20px; }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <span class="badge">Official MCP Registry · Glama ✓ Healthy · mcpservers.org Approved · 20 Live Store APIs</span>
-  <h1>Clearstream Real-Time Web Data APIs &amp; MCP Server</h1>
-  <p class="lead">20 zero-login, zero-browser data extraction APIs engineered for AI agents, RAG pipelines, n8n workflows, and Python scripts (<strong>all 20 live now</strong> on Apify Store). Strictly cheaper than #1 Store rivals (<strong>$0.09–$4.90 / 1,000 items</strong>, <strong>$0</strong> on failed or unchanged items). Every free Apify account includes <strong>$5/mo free credit</strong> (no credit card required).</p>
+  <span class="badge">20/20 Live on Apify Store · Official MCP Registry · Approved n8n Workflow #24701 · Glama ✓ Healthy</span>
+  <h1>Clearstream Pure-HTTP Web Scrapers &amp; MCP Server</h1>
+  <p class="lead">20 zero-login, 256 MB RAM web data scrapers engineered for <strong>AI agents, Clay.com agencies, Make.com, n8n, LangChain, and CrewAI</strong>. Strictly cheaper than every #1 Apify Store rival (<strong>$0.09–$4.50 / 1,000 items</strong>, <strong>$0</strong> on failed or unchanged items). Every free Apify account starts with <strong>$5/mo free credit</strong> (no card required).</p>
   <div class="cta-row">
     <a class="btn primary" href="https://apify.com/clearstream" target="_blank" rel="noopener">Run Free on Apify ($5/mo credit) →</a>
-    <a class="btn" href="https://github.com/clearstream-api/clearstream-mcp" target="_blank" rel="noopener">GitHub MCP Server (MIT)</a>
-    <a class="btn" href="https://github.com/clearstream-api/clearstream-apify-mcp-templates" target="_blank" rel="noopener">n8n Workflows &amp; Node</a>
+    <a class="btn green" href="https://n8n.io/workflows/24701" target="_blank" rel="noopener">Official n8n Workflow #24701 →</a>
+    <a class="btn" href="https://github.com/clearstream-api/clearstream-mcp" target="_blank" rel="noopener">GitHub MCP (MIT)</a>
+    <a class="btn" href="https://github.com/clearstream-api/clearstream-apify-mcp-templates" target="_blank" rel="noopener">Clay / Make / n8n / LangChain Kit</a>
     <a class="btn" href="https://www.npmjs.com/package/clearstream-mcp" target="_blank" rel="noopener">npm: clearstream-mcp</a>
-    <a class="btn" href="https://www.npmjs.com/package/n8n-nodes-clearstream" target="_blank" rel="noopener">npm: n8n-nodes-clearstream</a>
-    <a class="btn" href="https://github.com/clearstream-api/clearstream-agent-skills" target="_blank" rel="noopener">Agent Skills (npx skills)</a>
-    <a class="btn" href="https://glama.ai/mcp/servers/clearstream-api/clearstream-mcp" target="_blank" rel="noopener">Glama MCP Server (Rated B)</a>
-    <a class="btn" href="https://glama.ai/mcp/connectors/io.github.clearstream-api/clearstream-mcp" target="_blank" rel="noopener">Glama OAuth Connector</a>
-    <a class="btn" href="https://mcpservers.org/servers/badisimo99/clearstream-apify-mcp-templates" target="_blank" rel="noopener">Listed on mcpservers.org</a>
+    <a class="btn" href="https://www.npmjs.com/package/llms-txt-geo-audit" target="_blank" rel="noopener">Free CLI: llms-txt-geo-audit</a>
+    <a class="btn" href="https://www.npmjs.com/package/shopify-store-spy" target="_blank" rel="noopener">Free CLI: shopify-store-spy</a>
   </div>
 
+  <!-- Interactive Agency & Developer Cost-Savings Calculator -->
+  <div class="calc">
+    <h2 style="margin:0 0 6px;">Agency &amp; Pipeline Cost-Savings Calculator (ClearStream vs #1 Apify Store Rivals)</h2>
+    <p style="margin:0 0 18px; color:var(--muted); font-size:14px;">All 20 Actors include automatic Apify Bronze (-10%), Silver (-20%), and Gold (-40%) tier discounts + <code>onlyNewItems: true</code> ($0 on unchanged scheduled runs).</p>
+    <div class="calc-grid">
+      <div>
+        <label for="calcActor">Select Workflow / Scraper</label>
+        <select id="calcActor" onchange="updateCalc()">
+          <option value="yt">YouTube Transcripts &amp; RAG ($2.49/1k vs $10.00/1k #1 rival)</option>
+          <option value="amz">Amazon Reviews Scraper ($1.90/1k vs $6.00/1k #1 rival)</option>
+          <option value="seo">SEO Audit, llms.txt &amp; AI Crawler GEO ($3.90/1k vs $4.50–$40/1k rivals)</option>
+          <option value="li_jobs">LinkedIn Jobs Scraper ($1.20/1k vs $2.00/1k #1 rival)</option>
+          <option value="li_co">LinkedIn Company + Emails ($2.90/1k vs $4.00/1k #1 rival)</option>
+          <option value="shopify">Shopify Products &amp; Store Intel ($0.79/1k vs $1.80/1k #1 rival)</option>
+          <option value="reddit">Reddit Posts &amp; Buyer Intent ($1.39/1k vs $1.80/1k #1 rival)</option>
+          <option value="email">Bulk Email Verifier MX/DMARC/SMTP ($0.69/1k vs $3.00/1k #1 rival)</option>
+        </select>
+        <label for="calcVol">Monthly Volume: <strong id="volLabel" style="color:var(--text);">100,000 items / month</strong></label>
+        <input id="calcVol" type="range" min="10" max="500" step="10" value="100" oninput="updateCalc()">
+      </div>
+      <div>
+        <div class="stat-row">
+          <div class="stat"><div class="k">Rival Cost / Mo</div><div class="v" id="rivalMo">$1,000</div></div>
+          <div class="stat"><div class="k">ClearStream / Mo</div><div class="v" id="oursMo">$249</div></div>
+          <div class="stat"><div class="k">Annual Savings</div><div class="v save" id="saveYr">$9,012/yr</div></div>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+          <a id="calcCta" class="btn primary" href="https://apify.com/clearstream/youtube-transcript-chapters-mcp" target="_blank" rel="noopener">Try This Scraper Free ($5/mo credit) →</a>
+          <span id="freeYield" style="font-size:13px; color:var(--muted);"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Zero-Signup Free CLIs -->
   <div class="grid">
     <div class="box">
-      <h3>1. Zero-Install Remote MCP (20 Live Public Tools)</h3>
-      <pre>https://mcp.apify.com/?tools=clearstream/youtube-transcript-chapters-mcp,clearstream/linkedin-jobs-realtime-api,clearstream/google-ads-transparency-api,clearstream/linkedin-company-scraper-api,clearstream/youtube-channel-search-api,clearstream/sitemap-llms-markdown-crawler-api,clearstream/shopify-store-products-intel-api,clearstream/sec-edgar-filings-rag-api,clearstream/ats-tech-jobs-boards-api,clearstream/seo-technical-audit-ai-api,clearstream/youtube-comments-replies-api,clearstream/google-trends-realtime-api,clearstream/website-contact-tech-markdown-api,clearstream/google-news-realtime-api,clearstream/linkedin-ad-library-api,clearstream/reddit-posts-comments-search-api,clearstream/youtube-shorts-viral-api,clearstream/amazon-reviews-products-api,clearstream/email-verifier-smtp-mx-api,clearstream/appstore-googleplay-reviews-api</pre>
+      <h3>Free Zero-Key CLI #1: AI Search (GEO) &amp; llms.txt Audit</h3>
+      <p style="margin:0 0 8px; font-size:13.5px; color:var(--muted);">Audits 6 AI bots (GPTBot, ClaudeBot, PerplexityBot), <code>/llms.txt</code>, <code>/sitemap.xml</code>, JSON-LD &amp; SEO in 2s with CI <code>--min-score</code> exit gate.</p>
+      <pre>npx llms-txt-geo-audit https://stripe.com</pre>
     </div>
     <div class="box">
-      <h3>2. Local Stdio MCP (Node 20+, Live on npm)</h3>
+      <h3>Free Zero-Key CLI #2: Shopify Store &amp; App Stack Spy</h3>
+      <p style="margin:0 0 8px; font-size:13.5px; color:var(--muted);">Detects theme, 26+ marketing apps &amp; ad pixels (Klaviyo, Triple Whale, Attentive), best-sellers, and active discounts.</p>
+      <pre>npx shopify-store-spy https://www.allbirds.com</pre>
+    </div>
+    <div class="box">
+      <h3>20-Tool Local &amp; Remote MCP Server (Claude / Cursor)</h3>
+      <p style="margin:0 0 8px; font-size:13.5px; color:var(--muted);">Instant access to all 20 pure-HTTP Apify scrapers in Claude Desktop, Cursor, Windsurf, or Cline.</p>
       <pre>npx -y clearstream-mcp</pre>
-    </div>
-    <div class="box">
-      <h3>3. Python 1-Call API (2,000+ Free Items/mo)</h3>
-      <pre>curl -X POST "https://api.apify.com/v2/acts/clearstream~youtube-transcript-chapters-mcp/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
-  -H "Content-Type: application/json" \
-  -d '{"urls":["https://www.youtube.com/watch?v=jNQXAC9IVRw"]}'</pre>
     </div>
   </div>
 
+  <!-- High-LTV Agency Stack Drop-In Templates -->
+  <h2>Copy-Paste Drop-In Templates (Clay · Make · n8n · LangChain · CrewAI)</h2>
+  <div class="box" style="margin-bottom:32px;">
+    <div class="tabs">
+      <button class="tab active" onclick="showTab('clay', this)">Clay.com HTTP API</button>
+      <button class="tab" onclick="showTab('make', this)">Make.com HTTP Module</button>
+      <button class="tab" onclick="showTab('n8n', this)">n8n Workflows &amp; Node</button>
+      <button class="tab" onclick="showTab('langchain', this)">LangChain Python</button>
+      <button class="tab" onclick="showTab('crewai', this)">CrewAI Agent</button>
+    </div>
+    <div id="tab-clay" class="panel active">
+      <p style="margin:0 0 8px; font-size:14px; color:var(--muted);">Replace expensive $0.05–$0.20/row Clay waterfall credits with <strong>$0.00069–$0.0029/row</strong> direct Apify HTTP API enrichment (LinkedIn Company + Website Emails + Email Verifier):</p>
+      <pre>Method: POST
+Endpoint: https://api.apify.com/v2/acts/clearstream~linkedin-company-scraper-api/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN
+Headers:  Content-Type: application/json
+Body:
+{
+  "companies": ["{{Company Domain or LinkedIn URL}}"],
+  "enrichWebsiteContacts": true
+}
+// Then chain bulk email verification ($0.69/1k):
+// POST https://api.apify.com/v2/acts/clearstream~email-verifier-smtp-mx-api/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN
+// Body: { "emails": ["{{Email}}"], "enableCatchAllCheck": true }</pre>
+    </div>
+    <div id="tab-make" class="panel">
+      <p style="margin:0 0 8px; font-size:14px; color:var(--muted);">Add an <strong>HTTP → Make a request</strong> module in Make.com pointing at any of the 20 synchronous ClearStream endpoints (returns clean JSON array ready for Google Sheets, HubSpot, Airtable, or Slack):</p>
+      <pre>URL: https://api.apify.com/v2/acts/clearstream~shopify-store-products-intel-api/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN
+Method: POST
+Body type: Raw (application/json)
+Parse response: Yes
+Request content:
+{
+  "storeUrls": ["https://www.allbirds.com"],
+  "maxProductsPerStore": 25,
+  "sortByBestSelling": true,
+  "onlyNewItems": true
+}</pre>
+    </div>
+    <div id="tab-n8n" class="panel">
+      <p style="margin:0 0 8px; font-size:14px; color:var(--muted);">Install our official npm community node (<code>n8n-nodes-clearstream</code>) or import our approved official n8n workflow template <a href="https://n8n.io/workflows/24701" target="_blank" rel="noopener"><strong>#24701 (Shopify Competitor Deals)</strong></a> and 5 more gold-standard JSON templates in <a href="https://github.com/clearstream-api/clearstream-apify-mcp-templates/tree/main/n8n" target="_blank" rel="noopener">GitHub /n8n</a>:</p>
+      <pre># Install community node in n8n Settings -> Community Nodes:
+n8n-nodes-clearstream
+
+# Or run any Actor directly from n8n's built-in HTTP Request node:
+POST https://api.apify.com/v2/acts/clearstream~reddit-posts-comments-search-api/run-sync-get-dataset-items?token={{$env.APIFY_TOKEN}}
+{"subreddits": ["SaaS"], "searchQueries": ["alternative to"], "maxPostsPerTarget": 15, "onlyNewItems": true}</pre>
+    </div>
+    <div id="tab-langchain" class="panel">
+      <p style="margin:0 0 8px; font-size:14px; color:var(--muted);">Give any LangChain / LangGraph agent real-time web scraping, RAG transcripts, SEC EDGAR financials, or SEO auditing with 10 lines of Python:</p>
+      <pre>import os, requests
+from langchain_core.tools import tool
+
+@tool
+def scrape_youtube_transcript(url: str) -> list[dict]:
+    """Extract timestamped YouTube transcript, chapters & RAG chunks ($2.49/1k)."""
+    r = requests.post(
+        "https://api.apify.com/v2/acts/clearstream~youtube-transcript-chapters-mcp/run-sync-get-dataset-items",
+        params={"token": os.environ["APIFY_TOKEN"]},
+        json={"urls": [url], "includeChapters": True, "includeRagChunks": True},
+        timeout=60,
+    )
+    r.raise_for_status()
+    return r.json()</pre>
+    </div>
+    <div id="tab-crewai" class="panel">
+      <p style="margin:0 0 8px; font-size:14px; color:var(--muted);">Connect CrewAI agents directly to all 20 live ClearStream scrapers over standard MCP (zero custom wrappers):</p>
+      <pre>from crewai import Agent
+from crewai_tools import MCPServerAdapter
+from mcp import StdioServerParameters
+import os
+
+server = StdioServerParameters(
+    command="npx",
+    args=["-y", "clearstream-mcp"],
+    env={"APIFY_TOKEN": os.environ["APIFY_TOKEN"]},
+)
+with MCPServerAdapter(server) as tools:
+    researcher = Agent(role="Market Researcher", goal="Find competitor pricing & ads", backstory="Analyst", tools=tools)</pre>
+    </div>
+  </div>
+
+  <h2>All 20 Live Pure-HTTP Apify Scrapers</h2>
   <div class="filter">
-    <input id="q" type="search" placeholder="Filter 20 APIs (e.g. YouTube, LinkedIn, Shopify, SEC, SEO)..." oninput="filterRows()">
+    <input id="q" type="search" placeholder="Filter 20 Scrapers (e.g. YouTube, LinkedIn, Amazon, Reddit, Shopify, SEC, SEO)..." oninput="filterRows()">
   </div>
   <div class="table-wrap">
     <table id="tbl">
-      <thead><tr><th>Tool</th><th>Price / 1k</th><th>Rival Price</th><th>Key 100× Capabilities</th><th>Status</th></tr></thead>
+      <thead><tr><th>Scraper</th><th>Price / 1k</th><th>#1 Rival Price</th><th>Key Capabilities</th><th>Status</th></tr></thead>
       <tbody>
-        <tr><td><a href="https://apify.com/clearstream/youtube-transcript-chapters-mcp" target="_blank" rel="noopener">YouTube Transcript, Search &amp; RAG API</a></td><td class="price">$2.49</td><td>$2.75–$10</td><td>Cloud-IP safe cascade, keyword ?t= jump links, chapters, RAG chunks, sponsor extraction</td><td><span class="live">LIVE NOW</span></td></tr>
-        <tr><td><a href="https://apify.com/clearstream/linkedin-jobs-realtime-api" target="_blank" rel="noopener">LinkedIn Jobs Real-Time API</a></td><td class="price">$1.20 (+$0.50 detail)</td><td>$2.00</td><td>Zero cookies, normalized USD salary, 65+ skills, applicant ratio, direct ATS apply URL</td><td><span class="live">LIVE NOW</span></td></tr>
-        <tr><td><a href="https://apify.com/clearstream/google-ads-transparency-api" target="_blank" rel="noopener">Google Ads Transparency &amp; Ad Spy API</a></td><td class="price">$2.25</td><td>$3.00</td><td>Zero proxy pure RPC, Search/Display/YouTube creatives, 30d+/90d+ winning-ad longevity</td><td><span class="live">LIVE NOW</span></td></tr>
-        <tr><td><a href="https://apify.com/clearstream/linkedin-company-scraper-api" target="_blank" rel="noopener">LinkedIn Company + Website Emails API</a></td><td class="price">$2.90</td><td>$4.00</td><td>3-in-1: LinkedIn profile + live website emails + 40+ tech signatures + A+..D lead score</td><td><span class="live">LIVE NOW</span></td></tr>
-        <tr><td><a href="https://apify.com/clearstream/youtube-channel-search-api" target="_blank" rel="noopener">YouTube Channel, Search &amp; 10× Outlier API</a></td><td class="price">$0.99</td><td>$1.30–$2.50</td><td>10× viral outlier ratio, views/day velocity, sponsor &amp; email extraction, zero API key</td><td><span class="live">LIVE NOW</span></td></tr>
-        <tr><td><a href="https://apify.com/clearstream/sitemap-llms-markdown-crawler-api" target="_blank" rel="noopener">Sitemap, llms.txt &amp; LLM Markdown Crawler</a></td><td class="price">$2.90</td><td>$25.00</td><td>Auto-generated llms.txt &amp; llms-full.txt, RAG token counts, incremental delta sync</td><td><span class="live">LIVE NOW</span></td></tr>
-        <tr><td><a href="https://apify.com/clearstream/shopify-store-products-intel-api" target="_blank" rel="noopener">Shopify Products, Best-Sellers &amp; Lead Intel</a></td><td class="price">$0.79</td><td>$1.00</td><td>Best-seller ranks, theme/45+ apps/pixels, store emails, A+..D lead score, price drops</td><td><span class="live">LIVE NOW</span></td></tr>
-        <tr><td><a href="https://apify.com/clearstream/sec-edgar-filings-rag-api" target="_blank" rel="noopener">SEC EDGAR Filings, Form 4 &amp; XBRL API</a></td><td class="price">$2.25 (+$1.25 text)</td><td>$3.00</td><td>Live Form 4 XML insider trades, XBRL financial ratios, red-flag detector, RAG chunks</td><td><span class="live">LIVE NOW</span></td></tr>
-        <tr><td><a href="https://apify.com/clearstream/ats-tech-jobs-boards-api" target="_blank" rel="noopener">6-in-1 ATS Tech Jobs API</a></td><td class="price">$3.50</td><td>$5.00</td><td>Greenhouse, Lever, Ashby, Workable, SmartRecruiters &amp; Remotive in 81 MB RAM</td><td><span class="live">LIVE NOW</span></td></tr>
-        <tr><td><a href="https://apify.com/clearstream/seo-technical-audit-ai-api" target="_blank" rel="noopener">Technical SEO, Schema &amp; 2026 AI-Search Audit</a></td><td class="price">$4.90</td><td>$40.00</td><td>16× less RAM (256 MB vs 4 GB), 6 AI-bot GEO audit, 67+ signals, A+..F fix checklist</td><td><span class="live">LIVE NOW</span></td></tr>
-        <tr><td><a href="https://apify.com/clearstream/youtube-comments-replies-api" target="_blank" rel="noopener">YouTube Comments &amp; AI Sentiment API</a></td><td class="price">$1.49</td><td>$2.00</td><td>Nested reply threads, sentiment, viewer questions, feature requests, spam detection</td><td><span class="live">LIVE NOW</span></td></tr>
-        <tr><td><a href="https://apify.com/clearstream/google-trends-realtime-api" target="_blank" rel="noopener">Google Trends Breakout &amp; Real-Time API</a></td><td class="price">$4.50</td><td>$6.00</td><td>Time series, regional maps, breakout queries &amp; trending RSS over pure HTTP</td><td><span class="live">LIVE NOW</span></td></tr>
-        <tr><td><a href="https://apify.com/clearstream/website-contact-tech-markdown-api" target="_blank" rel="noopener">Website Contact, Tech, Lead Score &amp; RAG</a></td><td class="price">$2.50</td><td>$5–$100</td><td>Priority /contact BFS, emails, phones, socials, 90+ tech signatures, LLM Markdown</td><td><span class="live">LIVE NOW</span></td></tr>
-        <tr><td><a href="https://apify.com/clearstream/google-news-realtime-api" target="_blank" rel="noopener">Google News Crisis, Event &amp; URL Decoder</a></td><td class="price">$2.50 (+$1.00 dec)</td><td>$5.00</td><td>Date-sliced RSS news + decoded real publisher URLs + PR crisis/event classification</td><td><span class="live">LIVE NOW</span></td></tr>
-        <tr><td><a href="https://apify.com/clearstream/linkedin-ad-library-api" target="_blank" rel="noopener">LinkedIn Ad Library, Spend &amp; UTM Intel</a></td><td class="price">$2.20 (+$0.80 det)</td><td>$4.00</td><td>Zero-login B2B ads, EU impressions &amp; spend band estimates, UTM &amp; CTA extraction</td><td><span class="live">LIVE NOW</span></td></tr>
-        <tr><td><a href="https://apify.com/clearstream/reddit-posts-comments-search-api" target="_blank" rel="noopener">Reddit Posts, Comments &amp; Buyer Intent API</a></td><td class="price">$1.39 ($0.69 cmt)</td><td>$1.80</td><td>GummySearch alternative: pain-point &amp; buyer-intent tags, BFS threads, viral outliers</td><td><span class="live">LIVE NOW</span></td></tr>
-        <tr><td><a href="https://apify.com/clearstream/youtube-shorts-viral-api" target="_blank" rel="noopener">YouTube Shorts Viral Outlier API</a></td><td class="price">$2.90</td><td>$4.00</td><td>10× Shorts viral outlier ratios, views/hour velocity, sound attribution, sponsor intel</td><td><span class="live">LIVE NOW</span></td></tr>
-        <tr><td><a href="https://apify.com/clearstream/amazon-reviews-products-api" target="_blank" rel="noopener">Amazon Products, Deals &amp; Reviews API</a></td><td class="price">$3.90 ($1.90 rev)</td><td>$6.00</td><td>&lt;=80 MB peak RAM across 12 marketplaces, Buy Box, unit price, defect-review alerts</td><td><span class="live">LIVE NOW</span></td></tr>
-        <tr><td><a href="https://apify.com/clearstream/email-verifier-smtp-mx-api" target="_blank" rel="noopener">Email Verifier, Gateway &amp; DMARC API</a></td><td class="price">$0.69</td><td>$0.89–$3</td><td>MX/SPF/DMARC enforcement, M365/Google/Proofpoint/Mimecast detection, B2B classifier</td><td><span class="live">LIVE NOW</span></td></tr>
-        <tr><td><a href="https://apify.com/clearstream/appstore-googleplay-reviews-api" target="_blank" rel="noopener">App Store &amp; Google Play Reviews API</a></td><td class="price">$0.09 ($0.90 meta)</td><td>$0.10–$1</td><td>Unified iOS + Android reviews, crash/billing/churn tags, version-regression alerts</td><td><span class="live">LIVE NOW</span></td></tr>
+        <tr><td><a href="https://apify.com/clearstream/youtube-transcript-chapters-mcp" target="_blank" rel="noopener">YouTube Transcript Scraper, Chapters &amp; RAG</a></td><td class="price">$2.49</td><td>$10.00</td><td>Cloud-IP safe cascade, keyword ?t= jump links, chapters, SRT/VTT, RAG chunks</td><td><span class="live">LIVE NOW</span></td></tr>
+        <tr><td><a href="https://apify.com/clearstream/linkedin-jobs-realtime-api" target="_blank" rel="noopener">LinkedIn Jobs Scraper — No Login, Real-Time</a></td><td class="price">$1.20 (+$0.50 detail)</td><td>$2.00</td><td>Zero cookies, normalized USD salary, 65+ skills, applicant ratio, ATS URL</td><td><span class="live">LIVE NOW</span></td></tr>
+        <tr><td><a href="https://apify.com/clearstream/google-ads-transparency-api" target="_blank" rel="noopener">Google Ads Transparency Scraper &amp; Ad Spy</a></td><td class="price">$2.25</td><td>$3.00</td><td>Zero proxy pure RPC, Search/Display/YouTube creatives, 30d+/90d+ longevity</td><td><span class="live">LIVE NOW</span></td></tr>
+        <tr><td><a href="https://apify.com/clearstream/linkedin-company-scraper-api" target="_blank" rel="noopener">LinkedIn Company Scraper + Website Emails</a></td><td class="price">$2.90</td><td>$4.00</td><td>3-in-1: LinkedIn profile + live website emails + 40+ tech signatures + lead score</td><td><span class="live">LIVE NOW</span></td></tr>
+        <tr><td><a href="https://apify.com/clearstream/youtube-channel-search-api" target="_blank" rel="noopener">YouTube Channel &amp; Search Scraper</a></td><td class="price">$0.99</td><td>$1.30–$2.50</td><td>10× viral outlier ratio, views/day velocity, sponsor &amp; email extraction</td><td><span class="live">LIVE NOW</span></td></tr>
+        <tr><td><a href="https://apify.com/clearstream/sitemap-llms-markdown-crawler-api" target="_blank" rel="noopener">Sitemap, llms.txt &amp; Markdown RAG Crawler</a></td><td class="price">$2.90</td><td>$25.00</td><td>Auto-generated llms.txt &amp; llms-full.txt, RAG token counts, incremental delta sync</td><td><span class="live">LIVE NOW</span></td></tr>
+        <tr><td><a href="https://apify.com/clearstream/shopify-store-products-intel-api" target="_blank" rel="noopener">Shopify Products Scraper, Best-Sellers &amp; Apps</a></td><td class="price">$0.79</td><td>$1.80</td><td>Best-seller ranks, theme/45+ apps/pixels, store emails, lead score, price drops</td><td><span class="live">LIVE NOW</span></td></tr>
+        <tr><td><a href="https://apify.com/clearstream/sec-edgar-filings-rag-api" target="_blank" rel="noopener">SEC EDGAR Scraper — 10-K, 8-K, Form 4 &amp; XBRL</a></td><td class="price">$2.25 (+$1.25 text)</td><td>$3.00</td><td>Live Form 4 XML insider trades, XBRL financial ratios, red-flag detector, RAG</td><td><span class="live">LIVE NOW</span></td></tr>
+        <tr><td><a href="https://apify.com/clearstream/ats-tech-jobs-boards-api" target="_blank" rel="noopener">ATS Jobs Scraper — Greenhouse, Lever &amp; Ashby</a></td><td class="price">$3.50</td><td>$5.00</td><td>Greenhouse, Lever, Ashby, Workable, SmartRecruiters &amp; Remotive in 81 MB RAM</td><td><span class="live">LIVE NOW</span></td></tr>
+        <tr><td><a href="https://apify.com/clearstream/seo-technical-audit-ai-api" target="_blank" rel="noopener">SEO Audit, llms.txt &amp; AI Crawler Checker (GEO)</a></td><td class="price">$3.90</td><td>$4.50–$40.00</td><td>16× less RAM (256 MB vs 4 GB), 6 AI-bot GEO audit, 67+ signals, A+..F fixes</td><td><span class="live">LIVE NOW</span></td></tr>
+        <tr><td><a href="https://apify.com/clearstream/youtube-comments-replies-api" target="_blank" rel="noopener">YouTube Comments Scraper &amp; Replies</a></td><td class="price">$1.49</td><td>$2.00</td><td>Nested reply threads, sentiment, viewer questions, feature requests, spam filter</td><td><span class="live">LIVE NOW</span></td></tr>
+        <tr><td><a href="https://apify.com/clearstream/google-trends-realtime-api" target="_blank" rel="noopener">Google Trends Scraper — Breakout &amp; Real-Time</a></td><td class="price">$4.50</td><td>$6.00</td><td>Time series, regional maps, breakout momentum score &amp; trending RSS over HTTP</td><td><span class="live">LIVE NOW</span></td></tr>
+        <tr><td><a href="https://apify.com/clearstream/website-contact-tech-markdown-api" target="_blank" rel="noopener">Website Contact &amp; Email Scraper + Tech Stack</a></td><td class="price">$2.50</td><td>$5–$100</td><td>Priority /contact BFS, emails, phones, socials, 90+ tech signatures, LLM Markdown</td><td><span class="live">LIVE NOW</span></td></tr>
+        <tr><td><a href="https://apify.com/clearstream/google-news-realtime-api" target="_blank" rel="noopener">Google News Scraper &amp; Real URL Decoder</a></td><td class="price">$2.50 (+$1.00 dec)</td><td>$5.00</td><td>Date-sliced RSS news + decoded real publisher URLs + PR crisis classification</td><td><span class="live">LIVE NOW</span></td></tr>
+        <tr><td><a href="https://apify.com/clearstream/linkedin-ad-library-api" target="_blank" rel="noopener">LinkedIn Ad Library Scraper &amp; Spend Spy</a></td><td class="price">$2.20 (+$0.80 det)</td><td>$4.00</td><td>Zero-login B2B ads, EU impressions &amp; spend band estimates, UTM &amp; CTA extraction</td><td><span class="live">LIVE NOW</span></td></tr>
+        <tr><td><a href="https://apify.com/clearstream/reddit-posts-comments-search-api" target="_blank" rel="noopener">Reddit Scraper — Posts, Comments &amp; Buyer Intent</a></td><td class="price">$1.39 ($0.69 cmt)</td><td>$1.80</td><td>Pain-point &amp; buyer-intent tags, nested threads, viral outliers, no Reddit API key</td><td><span class="live">LIVE NOW</span></td></tr>
+        <tr><td><a href="https://apify.com/clearstream/youtube-shorts-viral-api" target="_blank" rel="noopener">YouTube Shorts Scraper &amp; Viral Outliers</a></td><td class="price">$2.90</td><td>$4.00</td><td>10× Shorts viral outlier ratios, views/hour velocity, sound &amp; sponsor intel</td><td><span class="live">LIVE NOW</span></td></tr>
+        <tr><td><a href="https://apify.com/clearstream/amazon-reviews-products-api" target="_blank" rel="noopener">Amazon Products &amp; Reviews Scraper</a></td><td class="price">$3.90 ($1.90 rev)</td><td>$6.00</td><td>12 marketplaces in 256 MB RAM, Buy Box, BSR, unit price, defect-review alerts</td><td><span class="live">LIVE NOW</span></td></tr>
+        <tr><td><a href="https://apify.com/clearstream/email-verifier-smtp-mx-api" target="_blank" rel="noopener">Bulk Email Verifier — MX, DMARC &amp; SMTP</a></td><td class="price">$0.69</td><td>$0.89–$3.00</td><td>MX/SPF/DMARC enforcement, M365/Google/Proofpoint/Mimecast detection, B2B tags</td><td><span class="live">LIVE NOW</span></td></tr>
+        <tr><td><a href="https://apify.com/clearstream/appstore-googleplay-reviews-api" target="_blank" rel="noopener">App Store &amp; Google Play Reviews Scraper</a></td><td class="price">$0.09 ($0.90 meta)</td><td>$0.10–$1.00</td><td>Unified iOS + Android reviews, crash/billing/churn tags, version regressions</td><td><span class="live">LIVE NOW</span></td></tr>
       </tbody>
     </table>
   </div>
-  <footer>MIT Licensed MCP &amp; Templates · Built by <a href="https://apify.com/clearstream">@clearstream</a> · Python starters: <a href="https://github.com/clearstream-api/youtube-transcript-rag-python">youtube-transcript-rag-python</a> · <a href="https://github.com/clearstream-api/linkedin-jobs-enrichment-python">linkedin-jobs-enrichment-python</a></footer>
+  <footer>MIT Licensed MCP, CLIs &amp; Templates · Built by <a href="https://apify.com/clearstream">@clearstream</a> · Free CLIs: <a href="https://github.com/clearstream-api/llms-txt-geo-audit">llms-txt-geo-audit</a> · <a href="https://github.com/clearstream-api/shopify-store-spy">shopify-store-spy</a> · Python starters: <a href="https://github.com/clearstream-api/youtube-transcript-rag-python">youtube-transcript-rag-python</a> · <a href="https://github.com/clearstream-api/linkedin-jobs-enrichment-python">linkedin-jobs-enrichment-python</a></footer>
 </div>
 <script>
+const CALC = {
+  yt:      { ours: 2.49, rival: 10.00, slug: 'youtube-transcript-chapters-mcp' },
+  amz:     { ours: 1.90, rival: 6.00,  slug: 'amazon-reviews-products-api' },
+  seo:     { ours: 3.90, rival: 15.00, slug: 'seo-technical-audit-ai-api' },
+  li_jobs: { ours: 1.20, rival: 2.00,  slug: 'linkedin-jobs-realtime-api' },
+  li_co:   { ours: 2.90, rival: 4.00,  slug: 'linkedin-company-scraper-api' },
+  shopify: { ours: 0.79, rival: 1.80,  slug: 'shopify-store-products-intel-api' },
+  reddit:  { ours: 1.39, rival: 1.80,  slug: 'reddit-posts-comments-search-api' },
+  email:   { ours: 0.69, rival: 3.00,  slug: 'email-verifier-smtp-mx-api' },
+};
+function updateCalc() {
+  const k = document.getElementById('calcActor').value;
+  const volK = Number(document.getElementById('calcVol').value);
+  const cfg = CALC[k];
+  const rivalMo = Math.round(volK * cfg.rival);
+  const oursMo = Math.round(volK * cfg.ours);
+  const saveYr = Math.max(0, (rivalMo - oursMo) * 12);
+  const freeItems = Math.floor(4990 / cfg.ours);
+  document.getElementById('volLabel').textContent = (volK * 1000).toLocaleString() + ' items / month';
+  document.getElementById('rivalMo').textContent = '$' + rivalMo.toLocaleString();
+  document.getElementById('oursMo').textContent = '$' + oursMo.toLocaleString();
+  document.getElementById('saveYr').textContent = '$' + saveYr.toLocaleString() + '/yr';
+  document.getElementById('calcCta').href = 'https://apify.com/clearstream/' + cfg.slug;
+  document.getElementById('freeYield').textContent = 'Free $5/mo credit ≈ ' + freeItems.toLocaleString() + ' free items/mo';
+}
+function showTab(id, btn) {
+  for (const el of document.querySelectorAll('.panel')) el.classList.remove('active');
+  for (const el of document.querySelectorAll('.tab')) el.classList.remove('active');
+  document.getElementById('tab-' + id).classList.add('active');
+  btn.classList.add('active');
+}
 function filterRows() {
   const v = document.getElementById('q').value.toLowerCase();
   for (const tr of document.querySelectorAll('#tbl tbody tr')) {
     tr.style.display = tr.innerText.toLowerCase().includes(v) ? '' : 'none';
   }
 }
+updateCalc();
 </script>
 </body>
 </html>
