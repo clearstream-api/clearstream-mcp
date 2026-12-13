@@ -1,0 +1,18 @@
+# ClearStream Pure-HTTP Web Scrapers & MCP Server
+
+> 20 zero-login, 256 MB RAM pure-HTTP Apify Scrapers, MCP Server (npx -y clearstream-mcp), free zero-key CLIs (llms-txt-geo-audit, shopify-store-spy), and agency templates for Clay.com, Make.com, n8n, LangChain, and CrewAI — strictly cheaper than #1 Apify Store rivals ($0.09–$4.50/1k, $5/mo free credit).
+
+## Core Guides & Rival Comparisons
+- [All 20 Live Apify Scrapers & Interactive Cost Calculator](https://clearstream-api.github.io/clearstream-mcp/): Full catalog, Clay/Make/n8n/LangChain/CrewAI templates, and live savings calculator.
+- [Amazon Products & Reviews Scraper — 3.15× Cheaper ($1.90/1k vs $6.00/1k)](https://clearstream-api.github.io/clearstream-mcp/amazon-reviews-scraper.html): Switch from 2.7-star $6/1k Amazon review scrapers to ClearStream's 256 MB pure-HTTP Amazon Products & Reviews Scraper ($1.90/1k reviews, $3.90/1k products, 12 marketplaces, $5/mo free credit).
+- [YouTube Transcript, Chapters & RAG Scraper — 4.0× Cheaper ($2.49/1k vs $10.00/1k)](https://clearstream-api.github.io/clearstream-mcp/youtube-transcript-scraper.html): 4x cheaper alternative to $10/1k YouTube transcript scrapers. Cloud-IP safe 256 MB pure-HTTP YouTube Transcript Scraper with chapters, SRT/VTT, RAG chunks & keyword ?t= jump links ($2.49/1k).
+- [Shopify Products, Best-Sellers & App Stack Scraper ($0.79/1k)](https://clearstream-api.github.io/clearstream-mcp/shopify-products-scraper.html): Extract Shopify catalogs, best-seller ranks, compare-at discounts, installed apps (Klaviyo, Triple Whale, Recharge) & store contact emails at $0.79/1k + free npx shopify-store-spy CLI & official n8n #24701.
+- [Cookie-Free LinkedIn Jobs ($1.20/1k) & Company Email Enrichment ($2.90/1k)](https://clearstream-api.github.io/clearstream-mcp/linkedin-jobs-company-scraper.html): Cookie-free LinkedIn Jobs ($1.20/1k) and LinkedIn Company + Website Email Enrichment ($2.90/1k) + Bulk Email Verifier ($0.69/1k) built for Clay.com, Make.com, n8n & B2B lead gen agencies.
+- [AI Search (GEO), /llms.txt & 6 AI Crawler Technical SEO Auditor ($3.90/1k)](https://clearstream-api.github.io/clearstream-mcp/llms-txt-geo-seo-audit.html): Audit GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot, /llms.txt, JSON-LD & 67+ SEO signals free via npx llms-txt-geo-audit & GitHub Action, or scale to 500 URLs on Apify at $3.90/1k.
+- [SEC EDGAR 10-K, 8-K, Form 4 Insider Trades & XBRL API ($2.25/1k)](https://clearstream-api.github.io/clearstream-mcp/sec-edgar-form4-xbrl-api.html): Fast 65 MB RAM SEC EDGAR scraper extracting live Form 4 XML insider buys/sells, XBRL GAAP financial metrics, 8-K alerts & RAG-ready filing Markdown at $2.25/1k on Apify.
+
+## Free Open-Source Tools & Registries (MIT)
+- [llms-txt-geo-audit CLI & GitHub Action](https://github.com/clearstream-api/llms-txt-geo-audit): Zero-key AI Search (GEO), /llms.txt & 6 AI bot auditor (`npx llms-txt-geo-audit`).
+- [shopify-store-spy CLI](https://github.com/clearstream-api/shopify-store-spy): Zero-key Shopify theme, 26+ apps/pixels & best-seller inspector (`npx shopify-store-spy`).
+- [Official n8n Workflow #24701](https://n8n.io/workflows/24701): Track Shopify competitor deals with Apify, Google Sheets and Slack.
+- [ClearStream Apify Store Profile (20 Live Actors)](https://apify.com/clearstream): Every free Apify account includes $5/mo complimentary credit.

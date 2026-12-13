@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEC EDGAR 10-K, 10-Q, 8-K, Form 4 Insider Trades & XBRL API ($2.25/1k)</title>
+<meta name="description" content="Fast 65 MB RAM SEC EDGAR scraper extracting live Form 4 XML insider buys/sells, XBRL GAAP financial metrics, 8-K alerts & RAG-ready filing Markdown at $2.25/1k on Apify.">
+<link rel="canonical" href="https://clearstream-api.github.io/clearstream-mcp/sec-edgar-form4-xbrl-api.html">
+<meta property="og:title" content="SEC EDGAR 10-K, 10-Q, 8-K, Form 4 Insider Trades & XBRL API ($2.25/1k)">
+<meta property="og:description" content="Fast 65 MB RAM SEC EDGAR scraper extracting live Form 4 XML insider buys/sells, XBRL GAAP financial metrics, 8-K alerts & RAG-ready filing Markdown at $2.25/1k on Apify.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://clearstream-api.github.io/clearstream-mcp/sec-edgar-form4-xbrl-api.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "SEC EDGAR 10-K, 8-K, Form 4 Insider Trades & XBRL API ($2.25/1k)", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cloud / API / MCP", "url": "https://apify.com/clearstream/sec-edgar-filings-rag-api", "description": "Fast 65 MB RAM SEC EDGAR scraper extracting live Form 4 XML insider buys/sells, XBRL GAAP financial metrics, 8-K alerts & RAG-ready filing Markdown at $2.25/1k on Apify.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "~2,220 SEC filings/month FREE on Apify's $5/mo Starter plan"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does clearstream/sec-edgar-filings-rag-api cost on Apify?", "acceptedAnswer": {"@type": "Answer", "text": "$2.25 / 1,000 filings (+$1.25 full Markdown). Every free Apify account includes $5/month credit (~2,220 SEC filings/month FREE on Apify's $5/mo Starter plan), plus automatic Bronze (-10%), Silver (-20%), and Gold (-40%) tier discounts."}}, {"@type": "Question", "name": "Does it require cookies, login credentials, or a browser?", "acceptedAnswer": {"@type": "Answer", "text": "No. All 20 ClearStream Actors run on 256 MB pure HTTP with Limited Permissions, zero cookies, and zero charge on failed or unchanged items."}}]}]}</script>
+<style>
+  :root { --bg:#0b0f17; --card:#121926; --border:#233046; --text:#e6edf7; --muted:#8fa3bf; --accent:#38bdf8; --green:#34d399; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  .wrap { max-width:920px; margin:0 auto; padding:40px 20px 80px; }
+  a { color:var(--accent); }
+  .nav { font-size:14px; margin-bottom:22px; color:var(--muted); }
+  h1 { font-size:clamp(26px,3.8vw,38px); line-height:1.2; margin:0 0 14px; }
+  .lead { font-size:17px; color:var(--muted); margin:0 0 24px; }
+  .cta { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:28px; }
+  .btn { display:inline-block; padding:12px 20px; border-radius:10px; text-decoration:none; font-weight:600; font-size:15px; border:1px solid var(--border); color:var(--text); background:var(--card); }
+  .btn.primary { background:var(--accent); color:#06121f; border-color:var(--accent); }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:20px; margin-bottom:20px; }
+  .card h2 { margin:0 0 10px; font-size:19px; color:var(--accent); }
+  table { width:100%; border-collapse:collapse; font-size:14.5px; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--border); }
+  pre { background:#070b12; border:1px solid var(--border); border-radius:8px; padding:14px; overflow:auto; font-size:13px; color:#cbd5e1; }
+  ul { margin:8px 0 0; padding-left:20px; }
+  li { margin-bottom:8px; }
+  .green { color:var(--green); font-weight:700; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav"><a href="https://clearstream-api.github.io/clearstream-mcp/">← All 20 ClearStream Apify Scrapers &amp; Cost Calculator</a></div>
+  <h1>SEC EDGAR 10-K, 8-K, Form 4 Insider Trades & XBRL API ($2.25/1k)</h1>
+  <p class="lead">Fast 65 MB RAM SEC EDGAR scraper extracting live Form 4 XML insider buys/sells, XBRL GAAP financial metrics, 8-K alerts & RAG-ready filing Markdown at $2.25/1k on Apify.</p>
+  <div class="cta">
+    <a class="btn primary" href="https://apify.com/clearstream/sec-edgar-filings-rag-api" target="_blank" rel="noopener">Run Free on Apify ($5/mo credit) →</a>
+    <a class="btn" href="https://clearstream-api.github.io/clearstream-mcp/">Compare All 20 Scrapers &amp; Savings Calculator</a>
+    <a class="btn" href="https://github.com/clearstream-api/clearstream-apify-mcp-templates" target="_blank" rel="noopener">Clay / Make / n8n / LangChain Templates</a>
+  </div>
+  <div class="card">
+    <h2>ClearStream vs #1 Apify Store Rival</h2>
+    <table>
+      <tr><th>Metric</th><th>ClearStream (`clearstream/sec-edgar-filings-rag-api`)</th><th>Legacy / #1 Rival</th></tr>
+      <tr><td><strong>Price</strong></td><td class="green">$2.25 / 1,000 filings (+$1.25 full Markdown)</td><td>Legacy SEC EDGAR scrapers ($3.00+/1k) & $99–$499/mo financial data APIs</td></tr>
+      <tr><td><strong>Net Savings</strong></td><td colspan="2" class="green">Runs full AAPL+NVDA 10-K/10-Q/Form 4 extraction in 65 MB RAM at $2.25/1k</td></tr>
+      <tr><td><strong>Free $5/mo Apify Credit</strong></td><td colspan="2">~2,220 SEC filings/month FREE on Apify's $5/mo Starter plan</td></tr>
+      <tr><td><strong>Architecture &amp; Security</strong></td><td>256 MB Pure HTTP · Limited Permissions · Bronze/Silver/Gold Discounts</td><td>Heavy headless browsers / 1–4 GB RAM</td></tr>
+    </table>
+  </div>
+  <div class="card">
+    <h2>Key Capabilities</h2>
+    <ul><li>Parses structured Form 4 XML insider transactions (shares, transaction price, insider title, buy/sell direction & net value)</li><li>Extracts normalized XBRL GAAP financials (revenue, net income, EPS, cash, debt, margins) without downloading 50 MB raw dumps</li><li>Converts 10-K, 10-Q, and 8-K filings into clean Markdown + overlapping RAG chunks for financial AI agents and quant research</li><li>Scheduled onlyNewItems alerts notify Slack or webhooks within minutes of new SEC filings ($0 when no new filings exist)</li></ul>
+  </div>
+  <div class="card">
+    <h2>1-Call REST API, Python &amp; MCP Quickstart</h2>
+    <pre>curl -X POST "https://api.apify.com/v2/acts/clearstream~sec-edgar-filings-rag-api/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"tickersOrCiks": ["AAPL", "NVDA"], "formTypes": ["10-K", "10-Q", "8-K", "4"], "includeXbrlFinancials": true, "includeInsiderTrades": true}'</pre>
+    <p style="margin:12px 0 0;font-size:14px;color:var(--muted);">Or connect all 20 scrapers in Claude Desktop, Cursor, Windsurf, or CrewAI: <code>npx -y clearstream-mcp</code></p>
+  </div>
+</div>
+</body>
+</html>
