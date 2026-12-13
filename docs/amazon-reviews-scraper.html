@@ -40,6 +40,7 @@
   <p class="lead">Switch from 2.7-star $6/1k Amazon review scrapers to ClearStream's 256 MB pure-HTTP Amazon Products & Reviews Scraper ($1.90/1k reviews, $3.90/1k products, 12 marketplaces, $5/mo free credit).</p>
   <div class="cta">
     <a class="btn primary" href="https://apify.com/clearstream/amazon-reviews-products-api" target="_blank" rel="noopener">Run Free on Apify ($5/mo credit) →</a>
+    <a class="btn" href="https://pypi.org/project/clearstream-data/" target="_blank" rel="noopener">Python SDK: pip install clearstream-data</a>
     <a class="btn" href="https://clearstream-api.github.io/clearstream-mcp/">Compare All 20 Scrapers &amp; Savings Calculator</a>
     <a class="btn" href="https://github.com/clearstream-api/clearstream-apify-mcp-templates" target="_blank" rel="noopener">Clay / Make / n8n / LangChain Templates</a>
   </div>
@@ -62,7 +63,7 @@
     <pre>curl -X POST "https://api.apify.com/v2/acts/clearstream~amazon-reviews-products-api/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{"searchQueries": ["wireless earbuds"], "marketplace": "amazon.com", "maxProductsPerQuery": 10, "extractReviews": true, "maxReviewsPerProduct": 20}'</pre>
-    <p style="margin:12px 0 0;font-size:14px;color:var(--muted);">Or connect all 20 scrapers in Claude Desktop, Cursor, Windsurf, or CrewAI: <code>npx -y clearstream-mcp</code></p>
+    <p style="margin:12px 0 0;font-size:14px;color:var(--muted);">Or install our zero-dep Python CLI/SDK (<a href="https://pypi.org/project/clearstream-data/" target="_blank" rel="noopener"><code>pip install clearstream-data</code></a>) or connect all 20 scrapers in Claude Desktop, Cursor, Windsurf, or CrewAI: <code>npx -y clearstream-mcp</code></p>
   </div>
 </div>
 </body>
