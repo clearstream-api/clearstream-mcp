@@ -1,6 +1,6 @@
 # ClearStream Pure-HTTP Web Scrapers & MCP Server
 
-> 20 zero-login, 256 MB RAM pure-HTTP Apify Scrapers, MCP Server (npx -y clearstream-mcp), free zero-key CLIs (llms-txt-geo-audit, shopify-store-spy), and agency templates for Clay.com, Make.com, n8n, LangChain, and CrewAI — strictly cheaper than #1 Apify Store rivals ($0.09–$4.50/1k, $5/mo free credit).
+> 20 zero-login, 256 MB RAM pure-HTTP Apify Scrapers, PyPI Python CLI & SDK (pip install clearstream-data), MCP Server (npx -y clearstream-mcp), 2 Official GitHub Marketplace Actions (llms-txt-geo-audit, shopify-store-spy), and agency templates for Clay.com, Make.com, n8n, LangChain, and CrewAI — strictly cheaper than #1 Apify Store rivals ($0.09–$4.50/1k, $5/mo free credit).
 
 ## Core Guides & Rival Comparisons
 - [All 20 Live Apify Scrapers & Interactive Cost Calculator](https://clearstream-api.github.io/clearstream-mcp/): Full catalog, Clay/Make/n8n/LangChain/CrewAI templates, and live savings calculator.
@@ -12,8 +12,9 @@
 - [SEC EDGAR 10-K, 8-K, Form 4 Insider Trades & XBRL API ($2.25/1k)](https://clearstream-api.github.io/clearstream-mcp/sec-edgar-form4-xbrl-api.html): Fast 65 MB RAM SEC EDGAR scraper extracting live Form 4 XML insider buys/sells, XBRL GAAP financial metrics, 8-K alerts & RAG-ready filing Markdown at $2.25/1k on Apify.
 
 ## Free Open-Source Tools & Registries (MIT)
-- [llms-txt-geo-audit CLI & GitHub Action](https://github.com/clearstream-api/llms-txt-geo-audit): Zero-key AI Search (GEO), /llms.txt & 6 AI bot auditor (`npx llms-txt-geo-audit`).
-- [shopify-store-spy CLI](https://github.com/clearstream-api/shopify-store-spy): Zero-key Shopify theme, 26+ apps/pixels & best-seller inspector (`npx shopify-store-spy`).
+- [clearstream-data Python CLI & 20-Actor SDK (PyPI)](https://pypi.org/project/clearstream-data/): Zero-dependency Python CLI (`pip install clearstream-data` / `uvx clearstream-data`) with free GEO/llms.txt audit, Shopify spy, SEC EDGAR Form 4 lookup & LangChain SDK.
+- [AI Search (GEO) & Technical SEO Audit — GitHub Marketplace Action](https://github.com/marketplace/actions/ai-search-geo-llms-txt-technical-seo-audit): Free zero-key CI `--min-score` gate + bulk Apify mode (`npx llms-txt-geo-audit`).
+- [Shopify Store App Stack & Price Monitor — GitHub Marketplace Action](https://github.com/marketplace/actions/shopify-store-app-stack-price-monitor): Free zero-key Shopify theme, 26+ apps/pixels & price inspector (`npx shopify-store-spy`).
 - [Official n8n Workflow #24701](https://n8n.io/workflows/24701): Track Shopify competitor deals with Apify, Google Sheets and Slack.
 - [ClearStream Apify Store Profile (20 Live Actors)](https://apify.com/clearstream): Every free Apify account includes $5/mo complimentary credit.
 

@@ -57,7 +57,7 @@
 </head>
 <body>
 <div class="wrap">
-  <span class="badge">20/20 Live on Apify Store · Official MCP Registry · Approved n8n Workflow #24701 · Glama ✓ Healthy</span>
+  <span class="badge">20/20 Live on Apify Store · Official MCP Registry · PyPI: clearstream-data · 2 GitHub Marketplace Actions · n8n #24701</span>
   <h1>Clearstream Pure-HTTP Web Scrapers &amp; MCP Server</h1>
   <p class="lead">20 zero-login, 256 MB RAM web data scrapers engineered for <strong>AI agents, Clay.com agencies, Make.com, n8n, LangChain, and CrewAI</strong>. Strictly cheaper than every #1 Apify Store rival (<strong>$0.09–$4.50 / 1,000 items</strong>, <strong>$0</strong> on failed or unchanged items). Every free Apify account starts with <strong>$5/mo free credit</strong> (no card required).</p>
   <div class="cta-row">
@@ -65,9 +65,10 @@
     <a class="btn green" href="https://n8n.io/workflows/24701" target="_blank" rel="noopener">Official n8n Workflow #24701 →</a>
     <a class="btn" href="https://github.com/clearstream-api/clearstream-mcp" target="_blank" rel="noopener">GitHub MCP (MIT)</a>
     <a class="btn" href="https://github.com/clearstream-api/clearstream-apify-mcp-templates" target="_blank" rel="noopener">Clay / Make / n8n / LangChain Kit</a>
+    <a class="btn" href="https://pypi.org/project/clearstream-data/" target="_blank" rel="noopener">PyPI: clearstream-data</a>
     <a class="btn" href="https://www.npmjs.com/package/clearstream-mcp" target="_blank" rel="noopener">npm: clearstream-mcp</a>
-    <a class="btn" href="https://www.npmjs.com/package/llms-txt-geo-audit" target="_blank" rel="noopener">Free CLI: llms-txt-geo-audit</a>
-    <a class="btn" href="https://www.npmjs.com/package/shopify-store-spy" target="_blank" rel="noopener">Free CLI: shopify-store-spy</a>
+    <a class="btn" href="https://github.com/marketplace/actions/ai-search-geo-llms-txt-technical-seo-audit" target="_blank" rel="noopener">GitHub Action: GEO/SEO Audit</a>
+    <a class="btn" href="https://github.com/marketplace/actions/shopify-store-app-stack-price-monitor" target="_blank" rel="noopener">GitHub Action: Shopify Spy</a>
   </div>
 
   <!-- Interactive Agency & Developer Cost-Savings Calculator -->
@@ -115,6 +116,12 @@
       <h3>Free Zero-Key CLI #2: Shopify Store &amp; App Stack Spy</h3>
       <p style="margin:0 0 8px; font-size:13.5px; color:var(--muted);">Detects theme, 26+ marketing apps &amp; ad pixels (Klaviyo, Triple Whale, Attentive), best-sellers, and active discounts.</p>
       <pre>npx shopify-store-spy https://www.allbirds.com</pre>
+    </div>
+    <div class="box">
+      <h3>Free Python CLI &amp; 20-Actor SDK (PyPI, 0 Deps)</h3>
+      <p style="margin:0 0 8px; font-size:13.5px; color:var(--muted);">Zero-dependency Python CLI for free GEO/llms.txt audits, Shopify spy, SEC EDGAR filings + 20 Apify scrapers for LangChain &amp; RAG.</p>
+      <pre>pip install clearstream-data
+clearstream geo https://stripe.com</pre>
     </div>
     <div class="box">
       <h3>20-Tool Local &amp; Remote MCP Server (Claude / Cursor)</h3>
@@ -171,21 +178,14 @@ POST https://api.apify.com/v2/acts/clearstream~reddit-posts-comments-search-api/
 {"subreddits": ["SaaS"], "searchQueries": ["alternative to"], "maxPostsPerTarget": 15, "onlyNewItems": true}</pre>
     </div>
     <div id="tab-langchain" class="panel">
-      <p style="margin:0 0 8px; font-size:14px; color:var(--muted);">Give any LangChain / LangGraph agent real-time web scraping, RAG transcripts, SEC EDGAR financials, or SEO auditing with 10 lines of Python:</p>
-      <pre>import os, requests
-from langchain_core.tools import tool
+      <p style="margin:0 0 8px; font-size:14px; color:var(--muted);">Install our zero-dependency Python SDK from <a href="https://pypi.org/project/clearstream-data/" target="_blank" rel="noopener"><strong>PyPI (<code>clearstream-data</code>)</strong></a> to run free local GEO/Shopify/SEC EDGAR checks or wire all 20 Apify scrapers into LangChain / LangGraph in 5 lines:</p>
+      <pre>pip install "clearstream-data[langchain]"
 
-@tool
-def scrape_youtube_transcript(url: str) -> list[dict]:
-    """Extract timestamped YouTube transcript, chapters & RAG chunks ($2.49/1k)."""
-    r = requests.post(
-        "https://api.apify.com/v2/acts/clearstream~youtube-transcript-chapters-mcp/run-sync-get-dataset-items",
-        params={"token": os.environ["APIFY_TOKEN"]},
-        json={"urls": [url], "includeChapters": True, "includeRagChunks": True},
-        timeout=60,
-    )
-    r.raise_for_status()
-    return r.json()</pre>
+from clearstream_data import ClearStreamClient
+client = ClearStreamClient()  # uses APIFY_TOKEN env var
+rows = client.youtube_transcript("https://www.youtube.com/watch?v=aircAruvnKk")
+# Or create a LangChain tool for any of the 20 scrapers:
+yt_tool = client.as_langchain_tool("youtube-transcript")</pre>
     </div>
     <div id="tab-crewai" class="panel">
       <p style="margin:0 0 8px; font-size:14px; color:var(--muted);">Connect CrewAI agents directly to all 20 live ClearStream scrapers over standard MCP (zero custom wrappers):</p>
